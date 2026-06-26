@@ -1,0 +1,2213 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teledoco — Czech Republic Partnership Proposal 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink: #0D1117;
+      --ink2: #1B2B4B;
+      --ink3: #2D3748;
+      --muted: #718096;
+      --border: #E2E8F0;
+      --surf: #F7F9FC;
+      --white: #fff;
+      --blue: #2B6CB0;
+      --blue-d: #1A4A80;
+      --blue-pale: #EBF4FF;
+      --sky: #3182CE;
+      --green: #059669;
+      --green-pale: #ECFDF5;
+      --red: #DC2626;
+      --red-pale: #FEF2F2;
+      --violet: #6C3CE1;
+      --violet-pale: #EDE9FF;
+      --amber: #D97706;
+      --amber-pale: #FFFBEB;
+      --gold: #C69500;
+      --gold-pale: #FFFBEB;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #fff;
+      color: var(--ink3);
+      font-size: 13.5px;
+      line-height: 1.65;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    /* === HERO SECTION === */
+    .hero {
+      background: linear-gradient(140deg, #0D1B35 0%, #1B2B4B 55%, #0D1B2B 100%);
+      padding: 68px 64px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-strip {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(to right, #D52B1E, #FFFFFF 50%, #003399);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -90px;
+      right: -90px;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(43, 108, 176, 0.18) 0%, transparent 65%);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -70px;
+      left: -50px;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(108, 60, 225, 0.1) 0%, transparent 65%);
+    }
+
+    /* Grid overlay on hero */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    /* Watermark shield in hero */
+    .hero-watermark {
+      position: absolute;
+      right: 60px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 0.05;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #90CDF4;
+      margin-bottom: 18px;
+      font-weight: 600;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: 50px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 em {
+      color: #90CDF4;
+      font-style: normal;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.5);
+      max-width: 600px;
+      font-weight: 300;
+      line-height: 1.75;
+      margin-bottom: 44px;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 44px;
+    }
+
+    .hm-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.3);
+      margin-bottom: 4px;
+    }
+
+    .hm-val {
+      font-size: 14px;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 36px;
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hs-val {
+      font-family: 'Syne', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .hs-val em {
+      color: #90CDF4;
+      font-style: normal;
+    }
+
+    .hs-lbl {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.35);
+      margin-top: 4px;
+    }
+
+    /* === SECTIONS === */
+    .section {
+      padding: 48px 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--blue-d);
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-family: 'Syne', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 16px;
+      height: 2px;
+      background: var(--sky);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .sec-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .body-text {
+      font-size: 13.5px;
+      color: var(--ink3);
+      line-height: 1.8;
+    }
+
+    .body-text p + p {
+      margin-top: 12px;
+    }
+
+    /* === CALLOUT === */
+    .callout {
+      border-radius: 10px;
+      padding: 17px 20px;
+      margin: 18px 0;
+      font-size: 13px;
+      line-height: 1.65;
+      border-left: 3px solid;
+    }
+
+    .callout.blue {
+      background: var(--blue-pale);
+      border-color: var(--sky);
+    }
+
+    .callout.green {
+      background: var(--green-pale);
+      border-color: var(--green);
+    }
+
+    .callout.violet {
+      background: var(--violet-pale);
+      border-color: var(--violet);
+    }
+
+    .callout.gold {
+      background: var(--gold-pale);
+      border-color: var(--gold);
+    }
+
+    .callout strong {
+      color: var(--ink);
+    }
+
+    /* === EU BADGES === */
+    .eu-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 14px 0;
+    }
+
+    .eu-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 20px;
+      background: var(--blue-pale);
+      border: 1px solid #BEE3F8;
+      color: var(--blue-d);
+    }
+
+    /* === COMPARISON TABLE === */
+    .vs-wrap {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin: 26px 0;
+    }
+
+    .vs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    .vs-table th {
+      padding: 11px 14px;
+      font-weight: 600;
+      font-size: 10px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .vs-table th:first-child {
+      background: var(--surf);
+      color: var(--muted);
+      text-align: left;
+      width: 32%;
+    }
+
+    .vs-table th.us {
+      background: var(--ink2);
+      color: #90CDF4;
+      text-align: center;
+    }
+
+    .vs-table th.them {
+      background: var(--surf);
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .vs-table td {
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .vs-table td:first-child {
+      background: var(--surf);
+      color: var(--ink3);
+      font-weight: 500;
+      font-size: 12px;
+    }
+
+    .vs-table td.us {
+      text-align: center;
+      background: var(--blue-pale);
+      color: var(--blue-d);
+      font-weight: 500;
+      font-size: 12px;
+    }
+
+    .vs-table td.them {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .tick {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .cross {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .partial {
+      color: var(--amber);
+    }
+
+    /* === FLOW === */
+    .flow-bg {
+      background: var(--surf);
+      border-radius: 14px;
+      padding: 28px;
+      margin: 22px 0;
+    }
+
+    .flow-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .flow-stages {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+    }
+
+    .flow-stage {
+      flex: 1;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 9px;
+      text-align: center;
+    }
+
+    .flow-stage.on {
+      background: var(--ink2);
+      border-color: var(--ink2);
+    }
+
+    .flow-stage-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--border);
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .flow-stage.on .flow-stage-num {
+      color: #90CDF4;
+    }
+
+    .flow-stage-t {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .flow-stage.on .flow-stage-t {
+      color: #fff;
+    }
+
+    .flow-stage-s {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .flow-stage.on .flow-stage-s {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .flow-arr {
+      width: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .flow-kpis {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .flow-kpi {
+      flex: 1;
+      text-align: center;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 5px;
+    }
+
+    .flow-kpi-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue-d);
+    }
+
+    .flow-kpi-l {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    /* === AI PANEL === */
+    .ai-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 22px 0;
+    }
+
+    .ai-block {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .ai-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .ai-badge.pat {
+      background: var(--blue-pale);
+      color: var(--blue-d);
+    }
+
+    .ai-badge.doc {
+      background: var(--violet-pale);
+      color: var(--violet);
+    }
+
+    .ai-block-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .ai-list {
+      list-style: none;
+    }
+
+    .ai-list li {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+
+    .ai-list li::before {
+      content: '→';
+      color: var(--blue-d);
+      flex-shrink: 0;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+
+    /* === RATING === */
+    .rating-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 22px 0;
+    }
+
+    .rating-b {
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .rating-b.bad {
+      background: var(--red-pale);
+      border: 1px solid #FCA5A5;
+    }
+
+    .rating-b.good {
+      background: var(--ink2);
+      border: 1px solid var(--ink2);
+    }
+
+    .rating-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .rating-b.bad .rating-lbl {
+      color: var(--red);
+    }
+
+    .rating-b.good .rating-lbl {
+      color: #90CDF4;
+    }
+
+    .rating-t {
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .rating-b.bad .rating-t {
+      color: var(--red);
+    }
+
+    .rating-b.good .rating-t {
+      color: #fff;
+    }
+
+    .rating-list {
+      list-style: none;
+    }
+
+    .rating-list li {
+      font-size: 12px;
+      padding: 4px 0;
+      border-bottom: 1px dotted;
+    }
+
+    .rating-b.bad .rating-list li {
+      color: #7F1D1D;
+      border-color: #FECACA;
+    }
+
+    .rating-b.good .rating-list li {
+      color: rgba(255, 255, 255, 0.55);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    /* === DATA === */
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 22px 0;
+    }
+
+    .data-card {
+      background: var(--ink2);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: default;
+    }
+
+    .data-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(13,17,23,0.3);
+    }
+
+    .data-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #90CDF4;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .data-l {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.35;
+    }
+
+    /* === MONITOR === */
+    .monitor {
+      background: var(--ink);
+      border-radius: 14px;
+      padding: 34px;
+      margin: 26px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .monitor::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(43, 108, 176, 0.18) 0%, transparent 70%);
+    }
+
+    .monitor-excl {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: #90CDF4;
+      color: var(--ink);
+      margin-bottom: 14px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .monitor-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .monitor-b {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.7;
+      margin-bottom: 22px;
+      max-width: 540px;
+    }
+
+    .monitor-items {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .mi {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .mi-icon {
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .mi-t {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .mi-b {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.5;
+    }
+
+    /* === PHARMA === */
+    .pharma-strip {
+      background: var(--ink);
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 24px 0;
+      display: flex;
+      gap: 36px;
+      align-items: flex-start;
+    }
+
+    .ps-left {
+      flex: 1.2;
+    }
+
+    .ps-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .ps-body {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.65;
+    }
+
+    .ps-meters {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .pm-row {}
+
+    .pm-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+
+    .pm-lbl {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .pm-val {
+      color: #90CDF4;
+      font-weight: 600;
+    }
+
+    .pm-bg {
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 4px;
+      height: 7px;
+      overflow: hidden;
+    }
+
+    .pm-fill {
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #1A4A80, #90CDF4);
+    }
+
+    .pm-ref-fill {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* === PHARMACY === */
+    .pharm-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .pharm-flag {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .pharm-country {
+      font-family: 'Syne', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .pharm-invest {
+      font-family: 'Syne', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--blue-d);
+      margin-bottom: 16px;
+    }
+
+    .pharm-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .pharm-section-lbl {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--blue-d);
+      margin-bottom: 10px;
+    }
+
+    .pharm-list {
+      list-style: none;
+    }
+
+    .pharm-list li {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 4px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      gap: 8px;
+      line-height: 1.4;
+    }
+
+    .pharm-list li::before {
+      content: '✦';
+      color: var(--sky);
+      font-size: 9px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .pharm-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 12px;
+      background: var(--blue-pale);
+      color: var(--blue-d);
+      margin-top: 12px;
+      border: 1px solid #BEE3F8;
+    }
+
+    /* === TOURISM === */
+    .tour-flow {
+      background: var(--surf);
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .tour-stages {
+      display: flex;
+      align-items: flex-start;
+      gap: 0;
+    }
+
+    .ts {
+      flex: 1;
+      text-align: center;
+      padding: 0 4px;
+    }
+
+    .ts-icon {
+      font-size: 24px;
+      margin-bottom: 7px;
+    }
+
+    .ts-t {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .ts-s {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .ts-arr {
+      width: 18px;
+      display: flex;
+      align-items: flex-start;
+      padding-top: 10px;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    /* === SAFETY === */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .sc {
+      border-radius: 10px;
+      padding: 16px;
+      border: 1px solid var(--border);
+    }
+
+    .sc.red {
+      border-left: 3px solid var(--red);
+      background: var(--red-pale);
+    }
+
+    .sc.green {
+      border-left: 3px solid var(--green);
+      background: var(--green-pale);
+    }
+
+    .sc.blue {
+      border-left: 3px solid var(--sky);
+      background: var(--blue-pale);
+    }
+
+    .sc-icon {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .sc-t {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .sc-b {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* === FEATURES GRID === */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .feat-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .feat-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+
+    .feat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .feat-card.blue::before {
+      background: var(--sky);
+    }
+
+    .feat-card.green::before {
+      background: var(--green);
+    }
+
+    .feat-card.violet::before {
+      background: var(--violet);
+    }
+
+    .feat-card.gold::before {
+      background: var(--gold);
+    }
+
+    .feat-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .feat-icon.blue {
+      background: var(--blue-pale);
+    }
+
+    .feat-icon.green {
+      background: var(--green-pale);
+    }
+
+    .feat-icon.violet {
+      background: var(--violet-pale);
+    }
+
+    .feat-icon.gold {
+      background: var(--gold-pale);
+    }
+
+    .feat-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+
+    .feat-b {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .feat-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-top: 9px;
+    }
+
+    .feat-tag.blue {
+      background: var(--blue-pale);
+      color: var(--blue-d);
+    }
+
+    .feat-tag.green {
+      background: var(--green-pale);
+      color: var(--green);
+    }
+
+    .feat-tag.excl {
+      background: var(--ink2);
+      color: #90CDF4;
+      font-size: 9px;
+      letter-spacing: 0.5px;
+    }
+
+    /* === REVENUE TABLE === */
+    .rev-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin: 20px 0;
+    }
+
+    .rev-table th {
+      text-align: left;
+      padding: 10px 13px;
+      background: var(--ink2);
+      color: #fff;
+      font-weight: 500;
+      font-size: 11px;
+    }
+
+    .rev-table th:first-child {
+      border-radius: 6px 0 0 0;
+    }
+
+    .rev-table th:last-child {
+      border-radius: 0 6px 0 0;
+      text-align: right;
+    }
+
+    .rev-table td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .rev-table td:last-child {
+      text-align: right;
+      font-weight: 500;
+    }
+
+    .rev-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .rev-table tr:nth-child(even) td {
+      background: var(--surf);
+    }
+
+    .rev-table tr.total td {
+      background: var(--ink2);
+      font-weight: 600;
+      border-top: 2px solid var(--sky);
+      color: #fff;
+    }
+
+    .rev-table tr.total td:last-child {
+      font-weight: 800;
+      font-size: 17px;
+      color: #90CDF4;
+    }
+
+    .rev-table tbody tr:hover td {
+      background: var(--surf);
+      transition: background 0.15s;
+    }
+
+    .rev-table tbody tr.total:hover td {
+      background: #243d61;
+    }
+
+    /* === KPI ROW === */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .kpi-box {
+      text-align: center;
+      padding: 20px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .kpi-box:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
+    }
+
+    .kpi-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .kpi-v.blue {
+      color: var(--blue-d);
+    }
+
+    .kpi-v.green {
+      color: var(--green);
+    }
+
+    .kpi-l {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .kpi-s {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 3px;
+      opacity: 0.7;
+    }
+
+    /* === TWO COLUMNS === */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 22px 0;
+    }
+
+    .bring-b {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .bring-b h4 {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border);
+      font-family: 'Syne', sans-serif;
+    }
+
+    .bring-b h4.blue {
+      color: var(--sky);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bring-b h4.blue::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--sky);
+      flex-shrink: 0;
+    }
+
+    .bring-b h4.green {
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bring-b h4.green::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    .bring-item {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.4;
+    }
+
+    .bring-item::before {
+      content: '→';
+      color: var(--muted);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* === PHASES === */
+    .phase-row {
+      display: flex;
+      gap: 12px;
+      margin: 9px 0;
+    }
+
+    .phase-badge {
+      flex-shrink: 0;
+      background: var(--blue-pale);
+      border: 1px solid var(--sky);
+      color: var(--blue-d);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      height: fit-content;
+      margin-top: 2px;
+      white-space: nowrap;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .phase-text {
+      font-size: 13px;
+      color: var(--ink3);
+      line-height: 1.5;
+    }
+
+    /* === FOOTER === */
+    .footer {
+      background: var(--ink);
+      padding: 28px 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-brand {
+      font-family: 'Syne', sans-serif;
+      color: rgba(255, 255, 255, 0.35);
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand strong {
+      color: #90CDF4;
+    }
+
+    .footer-note {
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.2);
+      text-align: right;
+    }
+
+    /* === LOGO === */
+    .logo-svg { display: block; }
+
+    /* === HERO LOGO BAR === */
+    .hero-logo-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 44px;
+    }
+
+    .hero-logo-bar .confidential-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .hero-logo-bar .confidential-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #90CDF4;
+      flex-shrink: 0;
+    }
+
+    /* === SECTION DECORATION === */
+    .section {
+      position: relative;
+    }
+
+    .section-logo-mark {
+      position: absolute;
+      top: 48px;
+      right: 64px;
+      opacity: 0.04;
+      pointer-events: none;
+    }
+
+    /* === TABLE ENHANCEMENTS === */
+    .vs-table tbody tr:hover td {
+      background-color: #f0f7ff;
+      transition: background 0.15s;
+    }
+    .vs-table tbody tr:hover td.us {
+      background-color: #d6eeff;
+    }
+
+    /* === PROGRESS BAR ANIMATION === */
+    @keyframes barSlide {
+      from { transform: scaleX(0); transform-origin: left; }
+      to   { transform: scaleX(1); transform-origin: left; }
+    }
+    .pm-fill {
+      animation: barSlide 1.4s cubic-bezier(.4,0,.2,1) both;
+    }
+
+    /* === CALLOUT ICON === */
+    .callout.blue::before  { content: 'ℹ'; margin-right: 6px; color: var(--sky); font-style: normal; }
+    .callout.green::before { content: '✓'; margin-right: 6px; color: var(--green); font-style: normal; }
+    .callout.gold::before  { content: '→'; margin-right: 6px; color: var(--gold); font-style: normal; }
+
+    /* === HERO GLOW === */
+    .hero h1 em {
+      text-shadow: 0 0 40px rgba(144,205,244,0.4);
+    }
+
+    /* === SECTION NAV DOT === */
+    .section::after {
+      content: '';
+      display: none;
+    }
+
+    /* === PAGE CORNER MARK === */
+    .page-corner {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      opacity: 0.12;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* === TELEDOCO PLUS MARK === */
+    .td-plus {
+      color: #3182CE;
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    /* === ANIMATED BARS === */
+    @keyframes grow {
+      from { width: 0; }
+      to { width: var(--w); }
+    }
+    .pm-fill {
+      animation: grow 1.2s cubic-bezier(.4,0,.2,1) both;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- ═══ TOP NAV BAR ═══ -->
+    <div style="background:#fff; border-bottom: 1px solid #E2E8F0; padding: 14px 64px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; backdrop-filter:blur(8px); background:rgba(255,255,255,0.95);">
+      <img src="teledoco_logo.jpg" height="76" alt="Teledoco" style="display:block;">
+      <div style="display:flex; gap:24px; align-items:center;">
+        <span style="font-size:11px; color:#718096; font-family:'Syne',sans-serif; letter-spacing:1px; text-transform:uppercase;">Czech Hub Proposal</span>
+        <span style="background:#EBF4FF; color:#1A4A80; font-size:10px; font-weight:600; padding:4px 12px; border-radius:20px; border:1px solid #BEE3F8; font-family:'Syne',sans-serif; letter-spacing:0.5px;">Май 2026</span>
+      </div>
+    </div>
+
+    <!-- ═══ HERO ═══ -->
+    <div class="hero">
+      <div class="hero-strip"></div>
+
+      <div class="hero-grid"></div>
+
+      <!-- Logo bar -->
+      <div class="hero-logo-bar">
+        <div class="confidential-badge">Confidential · До NDA</div>
+      </div>
+
+      <div class="hero-eyebrow">Czech Republic Partnership Proposal · Май 2026</div>
+      <h1>Czech Republic Hub:<br><em>100 000 пациентов</em><br>и ворота в Евросоюз</h1>
+      <p class="hero-sub">У вас есть то, чего нет у большинства партнёров: готовая русскоязычная база с реальным медицинским запросом. Мы даём врачей, аптеку, технологию и глобальный сервис. Вместе — полная экосистема, которую они искали.</p>
+      <div class="hero-meta">
+        <div>
+          <div class="hm-lbl">Адресовано</div>
+          <div class="hm-val">Czech Strategic Partner</div>
+        </div>
+        <div>
+          <div class="hm-lbl">Дата</div>
+          <div class="hm-val">Май 2026</div>
+        </div>
+        <div>
+          <div class="hm-lbl">Статус</div>
+          <div class="hm-val">Первичное КП · До NDA</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hs-val"><em>27</em></div>
+          <div class="hs-lbl">стран ЕС — единый рынок для аптеки</div>
+        </div>
+        <div>
+          <div class="hs-val"><em>24 ч</em></div>
+          <div class="hs-lbl">доставка препаратов по Праге после консультации</div>
+        </div>
+        <div>
+          <div class="hs-val"><em>0</em></div>
+          <div class="hs-lbl">языковых барьеров — синхронный перевод в реальном времени</div>
+        </div>
+        <div>
+          <div class="hs-val"><em>∞</em></div>
+          <div class="hs-lbl">данные от когорты → КИ → дополнительный доход</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ СУТЬ ═══ -->
+    <div class="section" style="position:relative; overflow:hidden;">
+      <div class="eyebrow">Ключевая идея</div>
+      <div class="sec-title">Teledoco — это не телемедицина. Это операционная система здравоохранения с европейской базой.</div>
+      <div class="body-text">
+        <p>Русскоязычная диаспора в Чехии — готовая аудитория с медицинским запросом: они хотят врачей на родном языке, понятные назначения, доступные препараты. Сейчас этот запрос не удовлетворен системно. Teledoco строит экосистему, которая отвечает на него полностью: телемедицина с русскоязычными врачами → аптека с персонализированными препаратами по ценам ниже аптечных → при необходимости — офлайн-лечение в Чехии или медицинский туризм в другие страны.</p>
+        <p>Чехия — не просто локальный рынок. Это ворота в Евросоюз: директива ЕС легализует трансграничные телемедицинские консультации, а аптека с европейской лицензией может отправлять персонализированные препараты в 27 стран. Ваши 100 000 пациентов расскажут об этом чехам, немцам, австрийцам — сарафанное радио работает.</p>
+      </div>
+
+      <div class="eu-tags">
+        <span class="eu-tag">🇪🇺 Директива ЕС 2011/24 — телемедицина между странами легальна</span>
+        <span class="eu-tag">🇪🇺 Directive 2001/83 Art. 3(1) — компаундинг по рецепту</span>
+        <span class="eu-tag">🇪🇺 Единый рынок — препараты в 27 стран ЕС</span>
+        <span class="eu-tag">🇪🇺 GDPR-совместимая архитектура данных</span>
+      </div>
+
+      <div class="callout blue" style="margin-top: 16px">
+        <strong>Телемедицина — точка входа и инструмент удержания, не главный источник дохода.</strong> Настоящие деньги: персонализированная фармация (маржа 80–200%), медтуризм в обоих направлениях, пожизненное ведение хроников, монетизация данных через исследования. Смотрите ниже.
+      </div>
+
+      <div class="vs-wrap">
+        <table class="vs-table">
+          <thead>
+            <tr>
+              <th>Параметр</th>
+              <th class="us">Teledoco</th>
+              <th class="them">Teladoc / MDLive / Doctolib</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>AI-сбор анамнеза до врача</td>
+              <td class="us"><span class="tick">✓</span> Полный, структурированный, с геоконтекстом</td>
+              <td class="them"><span class="cross">✗</span> Врач собирает всё сам</td>
+            </tr>
+            <tr>
+              <td>Рейтинг врача по исходам</td>
+              <td class="us"><span class="tick">✓</span> Слепой аудит + AI-мониторинг 100% кейсов</td>
+              <td class="them"><span class="cross">✗</span> Только отзывы</td>
+            </tr>
+            <tr>
+              <td>Умный мэтчинг под нозологию</td>
+              <td class="us"><span class="tick">✓</span> AI по компетенциям и реальным исходам</td>
+              <td class="them"><span class="partial">~</span> По специальности и расписанию</td>
+            </tr>
+            <tr>
+              <td>Фармацевтика в экосистеме</td>
+              <td class="us"><span class="tick">✓</span> Компаундинг, собственные субстанции, доставка</td>
+              <td class="them"><span class="cross">✗</span> Нет</td>
+            </tr>
+            <tr>
+              <td>Медицинский туризм (оба направления)</td>
+              <td class="us"><span class="tick">✓</span> Под ключ — из Чехии и в Чехию</td>
+              <td class="them"><span class="cross">✗</span> Нет</td>
+            </tr>
+            <tr>
+              <td>Домашняя диагностика</td>
+              <td class="us"><span class="tick">✓</span> Эксклюзивный модуль — только Teledoco</td>
+              <td class="them"><span class="cross">✗</span> Нет</td>
+            </tr>
+            <tr>
+              <td>Синхронный перевод голосом</td>
+              <td class="us"><span class="tick">✓</span> Реальное время, любой язык</td>
+              <td class="them"><span class="partial">~</span> Частично</td>
+            </tr>
+            <tr>
+              <td>Динамическое наблюдение</td>
+              <td class="us"><span class="tick">✓</span> AI-опросы, кривые симптомов, автотриггеры</td>
+              <td class="them"><span class="cross">✗</span> Нет</td>
+            </tr>
+            <tr>
+              <td>Доставка препаратов в 27 стран ЕС</td>
+              <td class="us"><span class="tick">✓</span> Через нашу EU-аптеку с компаундингом</td>
+              <td class="them"><span class="cross">✗</span> Нет</td>
+            </tr>
+            <tr>
+              <td>Страхование malpractice</td>
+              <td class="us"><span class="tick">✓</span> Встроено, полная защита пациента</td>
+              <td class="them"><span class="partial">~</span> На усмотрение врача</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ═══ ПУТЬ ПАЦИЕНТА ═══ -->
+    <div class="section">
+      <div class="eyebrow">Пользовательский опыт</div>
+      <div class="sec-title">Путь пациента — от симптома до доставки препарата за одну сессию</div>
+      <div class="body-text">
+        <p>Пациент из Праги или Брно никогда не чувствует себя брошенным. AI собрал анамнез, врач готов к консультации с готовым досье, назначения оформлены автоматически, аптека получила рецепт — и курьер уже едет. Всё на русском языке. Всё за один день.</p>
+      </div>
+      <div class="flow-bg">
+        <div class="flow-lbl">Интегрированный путь пациента — Teledoco Czech Hub</div>
+        <div class="flow-stages">
+          <div class="flow-stage on">
+            <div class="flow-stage-num">01</div>
+            <div class="flow-stage-t">AI-интейк</div>
+            <div class="flow-stage-s">Анамнез, геоконтекст, оцифровка документов</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage">
+            <div class="flow-stage-num">02</div>
+            <div class="flow-stage-t">Мэтчинг</div>
+            <div class="flow-stage-s">AI подбирает русскоязычного врача по нозологии</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage on">
+            <div class="flow-stage-num">03</div>
+            <div class="flow-stage-t">Консультация</div>
+            <div class="flow-stage-s">На родном языке. Автодок. AI-ассистент.</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage">
+            <div class="flow-stage-num">04</div>
+            <div class="flow-stage-t">Аптека</div>
+            <div class="flow-stage-s">Автоматический рецепт → доставка за 24 ч</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage on">
+            <div class="flow-stage-num">05</div>
+            <div class="flow-stage-t">Наблюдение</div>
+            <div class="flow-stage-s">Динамика, напоминания, повторные визиты</div>
+          </div>
+        </div>
+        <div class="flow-kpis">
+          <div class="flow-kpi">
+            <div class="flow-kpi-v">−60%</div>
+            <div class="flow-kpi-l">времени врача на сбор анамнеза</div>
+          </div>
+          <div class="flow-kpi">
+            <div class="flow-kpi-v">24 ч</div>
+            <div class="flow-kpi-l">назначение → препарат у пациента</div>
+          </div>
+          <div class="flow-kpi">
+            <div class="flow-kpi-v">−40%</div>
+            <div class="flow-kpi-l">диагностических ошибок</div>
+          </div>
+          <div class="flow-kpi">
+            <div class="flow-kpi-v">27</div>
+            <div class="flow-kpi-l">стран ЕС для доставки препаратов</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ AI ═══ -->
+    <div class="section">
+      <div class="eyebrow">Искусственный интеллект</div>
+      <div class="sec-title">AI работает на два фронта: делает врача сверхэффективным, а пациента — информированным</div>
+      <div class="body-text">
+        <p>Мы не заменяем врача. Мы убираем всё, что мешает ему быть хорошим врачом: рутинный сбор данных, поиск, заполнение документации, отслеживание динамики. AI берёт это на себя. Врач концентрируется на клиническом суждении.</p>
+      </div>
+      <div class="ai-grid">
+        <div class="ai-block">
+          <div class="ai-badge pat">Для пациента</div>
+          <div class="ai-block-t">AI-ассистент: от жалобы к досье</div>
+          <ul class="ai-list">
+            <li>Геймифицированный интерфейс — понятен любому, даже пожилому пациенту</li>
+            <li>Точная локализация боли: указывает точку на анатомической модели тела</li>
+            <li>Структурированные симптомы: характер, интенсивность по ВАШ, динамика, триггеры</li>
+            <li>Геоконтекст: эпидемиология и экология по адресу проживания и работы</li>
+            <li>Оцифровка документов: анализы, снимки, выписки — распознавание и структурирование</li>
+            <li>Опросы динамики через 3/7/14/30 дней — кривая выздоровления с автосигналом врачу</li>
+            <li>Единое досье здоровья — доступно любому врачу системы при согласии пациента</li>
+          </ul>
+        </div>
+        <div class="ai-block">
+          <div class="ai-badge doc">Для врача</div>
+          <div class="ai-block-t">AI-ассистент клинических решений</div>
+          <ul class="ai-list">
+            <li>К консультации — полное готовое досье: анамнез собран до врача системой</li>
+            <li>Дифференциальный диагноз с ранжированием и ссылками на кейс-стади</li>
+            <li>Проверка лекарственных взаимодействий в реальном времени</li>
+            <li>Геронтологическая и педиатрическая коррекция дозировок</li>
+            <li>Автозаполнение карточки, выписок и рецептов под диктовку врача</li>
+            <li>Кнопка «Коллега» — моментальный консультант из смежной специальности</li>
+            <li>Доступ к актуальным гайдлайнам, анатомическим атласам, базам редких нозологий</li>
+            <li>Аналитика кейсов: статистика исходов, зоны роста, паттерны</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout blue">
+        <strong>Реальный кейс:</strong> Пациентка из Танзании. Местный врач — шистосомоз по тесту Видаля. AI Teledoco мгновенно нашёл: золотые шахты с ртутью в 300 метрах от дома. Симптомы — нейротоксикология, а не инфекция. Пять антибиотиков при leaky gut — потенциально летальный исход. Именно это отличает «запись к врачу» от операционной системы здравоохранения.
+      </div>
+    </div>
+
+    <!-- ═══ РЕЙТИНГ ═══ -->
+    <div class="section">
+      <div class="eyebrow">Система качества</div>
+      <div class="sec-title">Первый в мире рейтинг врачей по клиническим исходам, а не по отзывам</div>
+      <div class="rating-grid">
+        <div class="rating-b bad">
+          <div class="rating-lbl">Как везде сейчас</div>
+          <div class="rating-t">«Доктор улыбался» → 5 звёзд</div>
+          <ul class="rating-list">
+            <li>Оценивает пациент без медобразования</li>
+            <li>Критерии: вежливость, скорость ответа</li>
+            <li>Нет связи с реальной эффективностью</li>
+            <li>Накручивается и манипулируется</li>
+            <li>Пациент не знает, тот ли это специалист</li>
+          </ul>
+        </div>
+        <div class="rating-b good">
+          <div class="rating-lbl">Рейтинг Teledoco</div>
+          <div class="rating-t">Только исходы. Только данные.</div>
+          <ul class="rating-list">
+            <li>Скорость и полнота выздоровления — объективно</li>
+            <li>Отсутствие хронизации и осложнений</li>
+            <li>Точность первичного диагноза ретроспективно</li>
+            <li>Слепой аудит асессоров — как peer-review</li>
+            <li>AI сканирует 100% кейсов непрерывно</li>
+            <li>Рейтинг по каждой нозологии отдельно</li>
+          </ul>
+        </div>
+      </div>
+      <div class="body-text">
+        <p>Высокий рейтинг: приоритетная выдача в мэтчинге, право ставить более высокую цену, доступ к КИ, возможность стать асессором. Платформе выгодно привлекать лучших врачей — и врачам выгодно здесь работать качественно.</p>
+      </div>
+    </div>
+
+    <!-- ═══ ДАННЫЕ ═══ -->
+    <div class="section">
+      <div class="eyebrow">Данные как стратегический актив</div>
+      <div class="sec-title">Каждый приём добавляет ценность — когорта пациентов как источник дохода от исследований</div>
+      <div class="body-text">
+        <p>Каждая консультация, каждый загруженный анализ, каждый ответ на динамический опрос — структурированные данные высочайшего качества: собраны с помощью AI, привязаны к исходам, содержат первичную документацию в исходном виде. Это ценнее любого больничного архива.</p>
+      </div>
+      <div class="data-grid">
+        <div class="data-card">
+          <div class="data-v">RWE</div>
+          <div class="data-l">Real-World Evidence для FDA / EMA — $1–50M за датасет</div>
+        </div>
+        <div class="data-card">
+          <div class="data-v">CRO</div>
+          <div class="data-l">Рекрутинг в КИ Phase I–IV — $5–25k за пациента</div>
+        </div>
+        <div class="data-card">
+          <div class="data-v">PV</div>
+          <div class="data-l">Фармаконадзор как сервис — $200k–2M/год за когорту</div>
+        </div>
+        <div class="data-card">
+          <div class="data-v">AI</div>
+          <div class="data-l">Обучение медицинских моделей — верифицированные диагнозы</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ ДОМАШНЯЯ ДИАГНОСТИКА ═══ -->
+    <div class="section">
+      <div class="eyebrow">Эксклюзивная технология</div>
+      <div class="sec-title">Домашние модули диагностики и мониторинга — только Teledoco</div>
+      <div class="monitor">
+        <div class="monitor-excl">⬡ ЭКСКЛЮЗИВНО · ТОЛЬКО TELEDOCO</div>
+        <div class="monitor-t">Клиника у пациента дома. Буквально.</div>
+        <div class="monitor-b">Главное возражение против телемедицины — «врач не может осмотреть». Мы его закрыли. Портативный диагностический модуль даёт врачу больше данных дистанционно, чем большинство очных приёмов — без поездки, без очереди, без стресса. Технология не лицензируется — только внутри экосистемы Teledoco.</div>
+        <div class="monitor-items">
+          <div class="mi">
+            <div class="mi-icon">🫀</div>
+            <div class="mi-t">Сенсорный блок (аускультация)</div>
+            <div class="mi-b">Прослушивание конкретного клапана сердца, доли лёгкого, отдела кишечника. Тонус сосудов, перистальтика. AI фильтрует артефакты. Разрешение до 0.5 см.</div>
+          </div>
+          <div class="mi">
+            <div class="mi-icon">🧪</div>
+            <div class="mi-t">Лабораторный блок (микрофлюидный чип)</div>
+            <div class="mi-b">Малый прокол пальца → 15 минут: ОАК с морфологией, воспалительные маркеры, биохимия, липиды, гормональные панели. Результаты — врачу немедленно.</div>
+          </div>
+          <div class="mi">
+            <div class="mi-icon">📈</div>
+            <div class="mi-t">Динамический мониторинг</div>
+            <div class="mi-b">Несколько раз в день, автотренды, «индивидуальная норма». Тромбоциты упали с 400 до 150 — сразу тревога, а не «чуть ниже нормы».</div>
+          </div>
+          <div class="mi">
+            <div class="mi-icon">👶</div>
+            <div class="mi-t">Педиатрия без поликлиник</div>
+            <div class="mi-b">Больной ребёнок не едет в поликлинику, где заразится ещё пятью вирусами. Врач — дистанционно, препарат — курьером за 24 ч в детской дозировке.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ ФАРМАЦЕВТИКА ═══ -->
+    <div class="section">
+      <div class="eyebrow">Фармацевтическая экосистема</div>
+      <div class="sec-title">Компаундинговый хаб ЕС: персонализированные препараты, маржа 80–200%, доставка в 27 стран</div>
+      <div class="body-text">
+        <p>Продажа готовых препаратов — это дистрибуция чужой маржи: аптека зарабатывает 10–25%. Персонализированный компаундинг — принципиально другая экономика: прибыльность в ключевых терапевтических группах составляет 80–200%. При этом пациент платит в 3–7 раз меньше брендовых аналогов. Это возможно потому, что <strong>Teledoco специально создаёт собственное производственное предприятие по синтезу ключевых фармацевтических субстанций</strong> — полный контроль качества и ценообразования на каждом этапе цепочки.</p>
+        <p>EU-лицензия чешской аптеки позволяет легально отправлять персонализированные препараты по рецепту врача во все 27 стран Евросоюза. Это значит: ваша аптека обслуживает не только 100 000 пациентов в Чехии, но и потенциально миллионы в Германии, Австрии, Нидерландах, Польше.</p>
+      </div>
+      <div class="pharma-strip">
+        <div class="ps-left">
+          <div class="ps-title">Прибыльность по терапевтическим группам</div>
+          <div class="ps-body">Компаундинг + контроль субстанций = наша экономика. Готовые препараты — для сравнения.</div>
+        </div>
+        <div class="ps-meters">
+          <div class="pm-row">
+            <div class="pm-top">
+              <span class="pm-lbl">Хронические аутоиммунные заболевания</span>
+              <span class="pm-val">150–200%</span>
+            </div>
+            <div class="pm-bg">
+              <div class="pm-fill" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="pm-row">
+            <div class="pm-top">
+              <span class="pm-lbl">Метаболические и эндокринные нозологии</span>
+              <span class="pm-val">120–180%</span>
+            </div>
+            <div class="pm-bg">
+              <div class="pm-fill" style="width: 82%"></div>
+            </div>
+          </div>
+          <div class="pm-row">
+            <div class="pm-top">
+              <span class="pm-lbl">Онкологические и стерильные формы</span>
+              <span class="pm-val">80–150%</span>
+            </div>
+            <div class="pm-bg">
+              <div class="pm-fill" style="width: 72%"></div>
+            </div>
+          </div>
+          <div class="pm-row">
+            <div class="pm-top">
+              <span class="pm-lbl">Пептиды, anti-aging, иммуномодуляция</span>
+              <span class="pm-val">150–200%</span>
+            </div>
+            <div class="pm-bg">
+              <div class="pm-fill" style="width: 92%"></div>
+            </div>
+          </div>
+          <div class="pm-row" style="opacity: 0.5">
+            <div class="pm-top">
+              <span class="pm-lbl">Для сравнения: готовые препараты (дистрибуция)</span>
+              <span class="pm-val">10–25%</span>
+            </div>
+            <div class="pm-bg">
+              <div class="pm-fill pm-ref-fill" style="width: 11%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pharm-card">
+        <div class="pharm-flag">🇨🇿</div>
+        <div class="pharm-country">Аптечный хаб — Чехия (EU-лицензия)</div>
+        <div class="pharm-invest">Инвестиции: €1 200 000 – €2 000 000</div>
+        <div class="pharm-2col">
+          <div>
+            <div class="pharm-section-lbl">Производственные мощности</div>
+            <ul class="pharm-list">
+              <li>Центральная аптека с полным асептическим блоком + 2–3 аптечных даркстора по Праге</li>
+              <li>Стерильные инъекции, глазные капли, инфузии, онкологические формы в инд. дозировках</li>
+              <li>Гормональные импланты с пролонгированным высвобождением, трансдермальные системы</li>
+              <li>Детские формы любого спектра — включая стерильные для новорождённых</li>
+              <li>Пептиды, авторские нейроактивные формы, нестандартные рецептуры</li>
+              <li>Compassionate use — препараты, которых нет в реестре ЕС, при жизненных показаниях</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pharm-section-lbl">Аналитика и уникальный сервис</div>
+            <ul class="pharm-list">
+              <li>ВЭЖХ, масс-спектрометр, ИК-спектроскопия — GMP-уровень аналитики</li>
+              <li>Фармацевты-консультанты: диалог с врачом и пациентом по форме и составу</li>
+              <li>«Одна капсула вместо десяти» — объединяем несколько препаратов в одну дозу</li>
+              <li>Предзаполненные месячные дозет-контейнеры утро/день/вечер — ничего не перепутаешь</li>
+              <li>Доставка по Праге за 24 ч; отправка в страны ЕС — 2–3 дня</li>
+              <li>Почтовая отправка на 2–3 мес терапии для постоянных пациентов в ЕС</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pharm-badge">Ключевые субстанции — от собственного производственного предприятия Teledoco</div>
+      </div>
+    </div>
+
+    <!-- ═══ МЕД ТУРИЗМ ═══ -->
+    <div class="section">
+      <div class="eyebrow">Медицинский туризм — оба направления</div>
+      <div class="sec-title">В Чехию из мира — и из Чехии в мир. Один клик заменяет сотни звонков.</div>
+      <div class="body-text">
+        <p>Медицинский туризм работает в обоих направлениях. <strong>В Чехию</strong> — пациенты из России, ЮВА и других стран приезжают на лечение: стоматология, ортопедия, реабилитация в Карловых Варах, офтальмология, IVF — всё значительно дешевле Западной Европы при сопоставимом качестве. <strong>Из Чехии</strong> — ваши пациенты летят в Таиланд, Израиль, Германию за нишевой экспертизой через нашу сеть хабов. Вы получаете агентский процент в обоих случаях.</p>
+      </div>
+
+      <div class="tour-flow">
+        <div style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); text-align: center; margin-bottom: 16px">Полный цикл под ключ — ни одного шага самостоятельно</div>
+        <div class="tour-stages">
+          <div class="ts">
+            <div class="ts-icon">💬</div>
+            <div class="ts-t">Онлайн-консультация</div>
+            <div class="ts-s">С врачом нужной клиники</div>
+          </div>
+          <div class="ts-arr">→</div>
+          <div class="ts">
+            <div class="ts-icon">📋</div>
+            <div class="ts-t">Медплан + смета</div>
+            <div class="ts-s">Полная стоимость, без сюрпризов</div>
+          </div>
+          <div class="ts-arr">→</div>
+          <div class="ts">
+            <div class="ts-icon">🛡️</div>
+            <div class="ts-t">Страховка</div>
+            <div class="ts-s">Malpractice + медицинская</div>
+          </div>
+          <div class="ts-arr">→</div>
+          <div class="ts">
+            <div class="ts-icon">✈️</div>
+            <div class="ts-t">Логистика</div>
+            <div class="ts-s">Трансфер, отель, эскорт если нужен</div>
+          </div>
+          <div class="ts-arr">→</div>
+          <div class="ts">
+            <div class="ts-icon">🏥</div>
+            <div class="ts-t">Лечение</div>
+            <div class="ts-s">Локальный хелпер, связь 24/7</div>
+          </div>
+          <div class="ts-arr">→</div>
+          <div class="ts">
+            <div class="ts-icon">🔄</div>
+            <div class="ts-t">Ведение онлайн</div>
+            <div class="ts-s">Тот же врач + аптека с доставкой</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="safety-grid">
+        <div class="sc red">
+          <div class="sc-icon">⚠️</div>
+          <div class="sc-t">Проблема сегодня</div>
+          <div class="sc-b">Самостоятельный поиск, языковой барьер, непонятно как выбрать врача, нет защиты при ошибке, никто не помогает на месте.</div>
+        </div>
+        <div class="sc green">
+          <div class="sc-icon">🛡️</div>
+          <div class="sc-t">Полная защита пациента</div>
+          <div class="sc-b">Страхование malpractice встроено в каждую процедуру. Если что-то пошло не так — платформа берёт на себя правовую защиту и компенсацию.</div>
+        </div>
+        <div class="sc blue">
+          <div class="sc-icon">🤝</div>
+          <div class="sc-t">Поддержка 24/7</div>
+          <div class="sc-b">Персональный менеджер платформы онлайн круглосуточно. Локальный хелпер на клиническом сайте. Прямая связь с врачом в любой момент.</div>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px">
+        <div class="callout blue"><strong>В Чехию:</strong> Стоматология (€800–3 000 vs €3–12 000 в Германии), ортопедия, офтальмология, реабилитация в Карловых Варах, IVF. Наш поток — пациенты из России, СНГ, Ближнего Востока и ЮВА.</div>
+        <div class="callout gold"><strong>Из Чехии:</strong> Тайланд, Германия, Израиль, Молдова — для нишевой экспертизы. Онлайн-консультация с зарубежным специалистом → организация поездки → вы получаете агентский % от нашей комиссии.</div>
+      </div>
+    </div>
+
+    <!-- ═══ КЛЮЧЕВЫЕ ФИЧИ ═══ -->
+    <div class="section">
+      <div class="eyebrow">Платформенные преимущества</div>
+      <div class="sec-title">Что делает Teledoco незаменимым для вашей аудитории</div>
+      <div class="feat-grid">
+        <div class="feat-card blue">
+          <div class="feat-icon blue">🌐</div>
+          <div class="feat-t">Нет языкового барьера</div>
+          <div class="feat-b">Синхронный перевод голосом и текстом. Русскоязычный врач принимает немецкого пациента. Документы автоматически переводятся в формат страны.</div>
+          <div class="feat-tag blue">Real-time AI</div>
+        </div>
+        <div class="feat-card green">
+          <div class="feat-icon green">⚡</div>
+          <div class="feat-t">Uber-модель: срочный приём</div>
+          <div class="feat-b">Нужен врач сейчас? Заявка с повышенной ставкой — врачи нужной специальности откликаются немедленно. Без очередей, без ожидания.</div>
+          <div class="feat-tag green">Динамическое ценообразование</div>
+        </div>
+        <div class="feat-card violet">
+          <div class="feat-icon violet">🏠</div>
+          <div class="feat-t">Домашняя диагностика — эксклюзив</div>
+          <div class="feat-b">Аускультация, лабораторный чип за 15 мин, динамический мониторинг — у пациента дома. Только Teledoco. Заменяет очный осмотр по объёму данных.</div>
+          <div class="feat-tag excl">⬡ Только Teledoco</div>
+        </div>
+        <div class="feat-card blue">
+          <div class="feat-icon blue">👶</div>
+          <div class="feat-t">Педиатрия без поликлиники</div>
+          <div class="feat-b">Больной ребёнок остаётся дома. Консультация онлайн. Препарат в детской стерильной дозировке — курьер за 24 часа. Никаких очередей к педиатру.</div>
+          <div class="feat-tag blue">Безопасная педиатрия</div>
+        </div>
+        <div class="feat-card green">
+          <div class="feat-icon green">💊</div>
+          <div class="feat-t">«Одна таблетка вместо десяти»</div>
+          <div class="feat-b">Пациент на 10 препаратах? Мы объединяем в 1–2 капсулы. Или дозет-контейнер на месяц: утро/день/вечер уже отсортировано — ничего не перепутаешь.</div>
+          <div class="feat-tag excl">⬡ Только Teledoco</div>
+        </div>
+        <div class="feat-card violet">
+          <div class="feat-icon violet">🔒</div>
+          <div class="feat-t">Безопасность и доверие</div>
+          <div class="feat-b">GDPR-совместимая архитектура, трёхуровневое шифрование. Пациент управляет доступом к своим данным. Монетизация данных — только деидентифицированных и только с согласием.</div>
+          <div class="feat-tag violet">Enterprise Security</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ ДОХОДЫ ═══ -->
+    <div class="section" style="position:relative; overflow:hidden;">
+
+      <div class="eyebrow">Ваш заработок</div>
+      <div class="sec-title">Структура доходов чешского партнёра — год 1 / год 3</div>
+      <table class="rev-table">
+        <thead>
+          <tr>
+            <th>Источник дохода</th>
+            <th>Год 1</th>
+            <th>Год 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Компаундинговая аптека</strong> — 40% от аптечной маржи платформы<br><small style="color: var(--muted)">2 500 пациентов на регулярной терапии × ср. €150/мес × маржа × 40% вам</small></td>
+            <td>€1 260 000</td>
+            <td>€5 355 000</td>
+          </tr>
+          <tr>
+            <td><strong>Роуминг-подтверждение рецептов</strong> — 80% от сервисного сбора<br><small style="color: var(--muted)">Чешский врач хаба подтверждает назначения → €8–10 за рецепт</small></td>
+            <td>€192 000</td>
+            <td>€576 000</td>
+          </tr>
+          <tr>
+            <td><strong>Реферальный доход с консультаций</strong> — 30% комиссии платформы<br><small style="color: var(--muted)">10 000 активных пациентов × 2.5 приёма × €90 × 30%</small></td>
+            <td>€168 000</td>
+            <td>€560 000</td>
+          </tr>
+          <tr>
+            <td><strong>Медтуризм В Чехию</strong> — 35% комиссии платформы (12% с клиники)<br><small style="color: var(--muted)">50 пациентов/мес × €4 000 ср. чек × 12% × 35%</small></td>
+            <td>€100 000</td>
+            <td>€756 000</td>
+          </tr>
+          <tr>
+            <td><strong>Медтуризм ИЗ Чехии</strong> — организация выезда в другие хабы<br><small style="color: var(--muted)">Ваши пациенты летят в Тайланд или Израиль — вы получаете агентский %</small></td>
+            <td>€50 000</td>
+            <td>€300 000</td>
+          </tr>
+          <tr>
+            <td><strong>% от продаж в других хабах</strong> — 10% аптечного дохода хаба<br><small style="color: var(--muted)">Ваш пациент купил препарат в Таиланде — вы получаете долю</small></td>
+            <td>€20 000</td>
+            <td>€160 000</td>
+          </tr>
+          <tr>
+            <td><strong>Клинические исследования</strong> — доля от рекрутинга по когорте<br><small style="color: var(--muted)">Поэтапно: рекрутинг в КИ — $5 000–25 000 за одного верифицированного пациента</small></td>
+            <td>€50 000</td>
+            <td>€300 000</td>
+          </tr>
+          <tr>
+            <td><strong>Подписки привлечённых врачей</strong> — 25% от Professional-тарифа<br><small style="color: var(--muted)">200 врачей × €49/мес × 25%</small></td>
+            <td>€29 400</td>
+            <td>€88 000</td>
+          </tr>
+          <tr class="total">
+            <td><strong>Итого</strong></td>
+            <td><strong>€1 869 400</strong></td>
+            <td><strong>€8 095 000</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="kpi-row">
+        <div class="kpi-box">
+          <div class="kpi-v blue">~€200k</div>
+          <div class="kpi-l">Вложения в хаб год 1</div>
+          <div class="kpi-s">офис, маркетинг, персонал</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v">€1.2–2M</div>
+          <div class="kpi-l">Инвестиции в аптеку</div>
+          <div class="kpi-s">полный аналитический и производственный комплекс</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v green">1:8+</div>
+          <div class="kpi-l">ROI в первый год</div>
+          <div class="kpi-s">на каждый вложенный евро</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ ЧТО ОТ КОГО ═══ -->
+    <div class="section">
+      <div class="eyebrow">Структура партнёрства</div>
+      <div class="sec-title">Что вносит каждая сторона</div>
+      <div class="two-col">
+        <div class="bring-b">
+          <h4 class="blue" style="display:flex; align-items:center; gap:10px;">
+            <span style="font-size:16px;">🇨🇿</span>
+            Вы — Czech Hub
+          </h4>
+          <div class="bring-item">База 100 000 пациентов — немедленный старт без затрат на привлечение</div>
+          <div class="bring-item">Сарафанное радио: русскоязычные расскажут чехам, немцам, австрийцам</div>
+          <div class="bring-item">Врачи: чешские и русскоязычные специалисты для онбординга в платформу</div>
+          <div class="bring-item">Клиники-партнёры: Прага, Карловы Вары, другие города — для медтуризма</div>
+          <div class="bring-item">Операция аптечного комплекса: фармацевты, помещение, EU-лицензирование</div>
+          <div class="bring-item">Курьерская служба: доставка в Праге за 24 ч, по Чехии за 48 ч</div>
+          <div class="bring-item">Адаптация к чешскому законодательству, лицензирование хаба</div>
+          <div class="bring-item">Маркетинг внутри диаспоры и для расширенной европейской аудитории</div>
+        </div>
+        <div class="bring-b">
+          <h4 class="green">Teledoco</h4>
+          <div class="bring-item">Платформа: AI-intake, умный мэтчинг, рейтинг по исходам, система помощи врачу</div>
+          <div class="bring-item">Русскоязычные врачи из любой точки мира — именно это хочет ваша база</div>
+          <div class="bring-item">Поток пациентов из России, СНГ, ЮВА — в чешские клиники</div>
+          <div class="bring-item">Субстанции и рецептуры с собственного производственного предприятия</div>
+          <div class="bring-item">Система роуминга рецептов — назначение легально в ЕС через хаб-врача</div>
+          <div class="bring-item">Синхронный перевод в реальном времени — нет языкового барьера</div>
+          <div class="bring-item">AI-ассистент для врача: дифференциальный диагноз, взаимодействия, автодокументация</div>
+          <div class="bring-item">Право продавать препараты в 27 стран ЕС через вашу аптеку</div>
+          <div class="bring-item">CRM, EMR-интеграция, аналитика хаба, страхование malpractice</div>
+          <div class="bring-item">Будущее: домашние диагностические устройства — детали под NDA</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ ДОРОЖНАЯ КАРТА ═══ -->
+    <div class="section">
+      <div class="eyebrow">Дорожная карта</div>
+      <div class="sec-title">Поэтапный запуск</div>
+      <div class="phase-row">
+        <div class="phase-badge">Фаза 1 · 1–4 мес</div>
+        <div class="phase-text">EU-лицензирование аптеки (GMP compliance). Онбординг первых 50–80 русскоязычных врачей. Первые рецептурные назначения пациентам из базы. Запуск курьерской доставки по Праге. Первые категории аптеки: метаболические, аутоиммунные, пептиды.</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Фаза 2 · 5–12 мес</div>
+        <div class="phase-text">Полный запуск компаундинга (стерильные формы, онко, детские). Договоры с 3–5 клиниками для медтуризма (Прага + Карловы Вары). Запуск системы роуминга рецептов. Начало доставки в страны ЕС. Первые даркстор-точки.</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Фаза 3 · 13–24 мес</div>
+        <div class="phase-text">Масштабирование: 200+ врачей, 20 000+ активных пациентов. Системный поток медтуристов из Германии и Австрии. Расширение аптечного охвата по ЕС. Первые B2B-контракты с корпорациями (корпоративное здоровье).</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Фаза 4 · 25+ мес</div>
+        <div class="phase-text">Децентрализованные клинические исследования. Интеграция с европейскими страховыми. Домашние диагностические устройства. Статус регионального хаба для Центральной и Восточной Европы.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-brand">
+        <strong>Teledoco</strong> · Czech Republic Partnership Proposal · Май 2026
+      </div>
+      <div class="footer-note">Конфиденциально. До NDA. Все цифры расчётные,<br>уточняются при due diligence.</div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode(node) {
+            const tag = node.parentElement && node.parentElement.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE') return NodeFilter.FILTER_REJECT;
+            return /Teledoco|TELEDOCO/.test(node.textContent)
+              ? NodeFilter.FILTER_ACCEPT
+              : NodeFilter.FILTER_SKIP;
+          }
+        }
+      );
+
+      const nodes = [];
+      let n;
+      while ((n = walker.nextNode())) nodes.push(n);
+
+      nodes.forEach(node => {
+        const parent = node.parentNode;
+        const parts = node.textContent.split(/(Teledoco|TELEDOCO)/g);
+        if (parts.length <= 1) return;
+
+        const frag = document.createDocumentFragment();
+        parts.forEach(part => {
+          if (part === 'Teledoco' || part === 'TELEDOCO') {
+            const s = document.createElement('span');
+            s.className = 'td-plus';
+            s.textContent = '+';
+            frag.appendChild(s);
+            frag.appendChild(document.createTextNode(part));
+          } else {
+            frag.appendChild(document.createTextNode(part));
+          }
+        });
+        parent.replaceChild(frag, node);
+      });
+    })();
+  </script>
+</body>
+</html>

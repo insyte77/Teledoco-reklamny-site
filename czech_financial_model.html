@@ -1,0 +1,2277 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teledoco — Финансовая модель · Czech Hub 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink: #0D1117;
+      --ink2: #1B2B4B;
+      --ink3: #2D3748;
+      --muted: #718096;
+      --border: #E2E8F0;
+      --surf: #F7F9FC;
+      --white: #fff;
+      --blue: #2B6CB0;
+      --blue-d: #1A4A80;
+      --blue-pale: #EBF4FF;
+      --sky: #3182CE;
+      --green: #059669;
+      --green-pale: #ECFDF5;
+      --red: #DC2626;
+      --red-pale: #FEF2F2;
+      --violet: #6C3CE1;
+      --violet-pale: #EDE9FF;
+      --amber: #D97706;
+      --amber-pale: #FFFBEB;
+      --gold: #C69500;
+      --gold-pale: #FFFBEB;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #fff;
+      color: var(--ink3);
+      font-size: 13.5px;
+      line-height: 1.65;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    /* === HERO SECTION === */
+    .hero {
+      background: linear-gradient(140deg, #0D1B35 0%, #1B2B4B 55%, #0D1B2B 100%);
+      padding: 68px 64px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-strip {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(to right, #D52B1E, #FFFFFF 50%, #003399);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -90px;
+      right: -90px;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(43, 108, 176, 0.18) 0%, transparent 65%);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -70px;
+      left: -50px;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(108, 60, 225, 0.1) 0%, transparent 65%);
+    }
+
+    /* Grid overlay on hero */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    /* Watermark shield in hero */
+    .hero-watermark {
+      position: absolute;
+      right: 60px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 0.05;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #90CDF4;
+      margin-bottom: 18px;
+      font-weight: 600;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: 45px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.05;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 em {
+      color: #90CDF4;
+      font-style: normal;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.5);
+      max-width: 600px;
+      font-weight: 300;
+      line-height: 1.75;
+      margin-bottom: 44px;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 44px;
+    }
+
+    .hm-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.3);
+      margin-bottom: 4px;
+    }
+
+    .hm-val {
+      font-size: 14px;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 36px;
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hs-val {
+      font-family: 'Syne', sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .hs-val em {
+      color: #90CDF4;
+      font-style: normal;
+    }
+
+    .hs-lbl {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.35);
+      margin-top: 4px;
+    }
+
+    /* === SECTIONS === */
+    .section {
+      padding: 48px 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--blue-d);
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-family: 'Syne', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 16px;
+      height: 2px;
+      background: var(--sky);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .sec-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .body-text {
+      font-size: 13.5px;
+      color: var(--ink3);
+      line-height: 1.8;
+    }
+
+    .body-text p + p {
+      margin-top: 12px;
+    }
+
+    /* === CALLOUT === */
+    .callout {
+      border-radius: 10px;
+      padding: 17px 20px;
+      margin: 18px 0;
+      font-size: 13px;
+      line-height: 1.65;
+      border-left: 3px solid;
+    }
+
+    .callout.blue {
+      background: var(--blue-pale);
+      border-color: var(--sky);
+    }
+
+    .callout.green {
+      background: var(--green-pale);
+      border-color: var(--green);
+    }
+
+    .callout.violet {
+      background: var(--violet-pale);
+      border-color: var(--violet);
+    }
+
+    .callout.gold {
+      background: var(--gold-pale);
+      border-color: var(--gold);
+    }
+
+    .callout strong {
+      color: var(--ink);
+    }
+
+    /* === EU BADGES === */
+    .eu-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 14px 0;
+    }
+
+    .eu-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 20px;
+      background: var(--blue-pale);
+      border: 1px solid #BEE3F8;
+      color: var(--blue-d);
+    }
+
+    /* === COMPARISON TABLE === */
+    .vs-wrap {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin: 26px 0;
+    }
+
+    .vs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    .vs-table th {
+      padding: 11px 14px;
+      font-weight: 600;
+      font-size: 10px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .vs-table th:first-child {
+      background: var(--surf);
+      color: var(--muted);
+      text-align: left;
+      width: 32%;
+    }
+
+    .vs-table th.us {
+      background: var(--ink2);
+      color: #90CDF4;
+      text-align: center;
+    }
+
+    .vs-table th.them {
+      background: var(--surf);
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .vs-table td {
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .vs-table td:first-child {
+      background: var(--surf);
+      color: var(--ink3);
+      font-weight: 500;
+      font-size: 12px;
+    }
+
+    .vs-table td.us {
+      text-align: center;
+      background: var(--blue-pale);
+      color: var(--blue-d);
+      font-weight: 500;
+      font-size: 12px;
+    }
+
+    .vs-table td.them {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .tick {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .cross {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .partial {
+      color: var(--amber);
+    }
+
+    /* === FLOW === */
+    .flow-bg {
+      background: var(--surf);
+      border-radius: 14px;
+      padding: 28px;
+      margin: 22px 0;
+    }
+
+    .flow-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .flow-stages {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+    }
+
+    .flow-stage {
+      flex: 1;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 9px;
+      text-align: center;
+    }
+
+    .flow-stage.on {
+      background: var(--ink2);
+      border-color: var(--ink2);
+    }
+
+    .flow-stage-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--border);
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .flow-stage.on .flow-stage-num {
+      color: #90CDF4;
+    }
+
+    .flow-stage-t {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .flow-stage.on .flow-stage-t {
+      color: #fff;
+    }
+
+    .flow-stage-s {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .flow-stage.on .flow-stage-s {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .flow-arr {
+      width: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .flow-kpis {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .flow-kpi {
+      flex: 1;
+      text-align: center;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 5px;
+    }
+
+    .flow-kpi-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue-d);
+    }
+
+    .flow-kpi-l {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    /* === AI PANEL === */
+    .ai-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 22px 0;
+    }
+
+    .ai-block {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .ai-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .ai-badge.pat {
+      background: var(--blue-pale);
+      color: var(--blue-d);
+    }
+
+    .ai-badge.doc {
+      background: var(--violet-pale);
+      color: var(--violet);
+    }
+
+    .ai-block-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .ai-list {
+      list-style: none;
+    }
+
+    .ai-list li {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+
+    .ai-list li::before {
+      content: '→';
+      color: var(--blue-d);
+      flex-shrink: 0;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+
+    /* === RATING === */
+    .rating-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 22px 0;
+    }
+
+    .rating-b {
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .rating-b.bad {
+      background: var(--red-pale);
+      border: 1px solid #FCA5A5;
+    }
+
+    .rating-b.good {
+      background: var(--ink2);
+      border: 1px solid var(--ink2);
+    }
+
+    .rating-lbl {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .rating-b.bad .rating-lbl {
+      color: var(--red);
+    }
+
+    .rating-b.good .rating-lbl {
+      color: #90CDF4;
+    }
+
+    .rating-t {
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .rating-b.bad .rating-t {
+      color: var(--red);
+    }
+
+    .rating-b.good .rating-t {
+      color: #fff;
+    }
+
+    .rating-list {
+      list-style: none;
+    }
+
+    .rating-list li {
+      font-size: 12px;
+      padding: 4px 0;
+      border-bottom: 1px dotted;
+    }
+
+    .rating-b.bad .rating-list li {
+      color: #7F1D1D;
+      border-color: #FECACA;
+    }
+
+    .rating-b.good .rating-list li {
+      color: rgba(255, 255, 255, 0.55);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    /* === DATA === */
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 22px 0;
+    }
+
+    .data-card {
+      background: var(--ink2);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: default;
+    }
+
+    .data-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(13,17,23,0.3);
+    }
+
+    .data-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #90CDF4;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .data-l {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.35;
+    }
+
+    /* === MONITOR === */
+    .monitor {
+      background: var(--ink);
+      border-radius: 14px;
+      padding: 34px;
+      margin: 26px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .monitor::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(43, 108, 176, 0.18) 0%, transparent 70%);
+    }
+
+    .monitor-excl {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: #90CDF4;
+      color: var(--ink);
+      margin-bottom: 14px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .monitor-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .monitor-b {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.7;
+      margin-bottom: 22px;
+      max-width: 540px;
+    }
+
+    .monitor-items {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .mi {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .mi-icon {
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .mi-t {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .mi-b {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.5;
+    }
+
+    /* === PHARMA === */
+    .pharma-strip {
+      background: var(--ink);
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 24px 0;
+      display: flex;
+      gap: 36px;
+      align-items: flex-start;
+    }
+
+    .ps-left {
+      flex: 1.2;
+    }
+
+    .ps-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .ps-body {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.65;
+    }
+
+    .ps-meters {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .pm-row {}
+
+    .pm-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-bottom: 4px;
+    }
+
+    .pm-lbl {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .pm-val {
+      color: #90CDF4;
+      font-weight: 600;
+    }
+
+    .pm-bg {
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 4px;
+      height: 7px;
+      overflow: hidden;
+    }
+
+    .pm-fill {
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, #1A4A80, #90CDF4);
+    }
+
+    .pm-ref-fill {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* === PHARMACY === */
+    .pharm-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .pharm-flag {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .pharm-country {
+      font-family: 'Syne', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .pharm-invest {
+      font-family: 'Syne', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--blue-d);
+      margin-bottom: 16px;
+    }
+
+    .pharm-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .pharm-section-lbl {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--blue-d);
+      margin-bottom: 10px;
+    }
+
+    .pharm-list {
+      list-style: none;
+    }
+
+    .pharm-list li {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 4px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      gap: 8px;
+      line-height: 1.4;
+    }
+
+    .pharm-list li::before {
+      content: '✦';
+      color: var(--sky);
+      font-size: 9px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .pharm-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 12px;
+      background: var(--blue-pale);
+      color: var(--blue-d);
+      margin-top: 12px;
+      border: 1px solid #BEE3F8;
+    }
+
+    /* === TOURISM === */
+    .tour-flow {
+      background: var(--surf);
+      border-radius: 12px;
+      padding: 22px;
+      margin: 20px 0;
+    }
+
+    .tour-stages {
+      display: flex;
+      align-items: flex-start;
+      gap: 0;
+    }
+
+    .ts {
+      flex: 1;
+      text-align: center;
+      padding: 0 4px;
+    }
+
+    .ts-icon {
+      font-size: 24px;
+      margin-bottom: 7px;
+    }
+
+    .ts-t {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .ts-s {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .ts-arr {
+      width: 18px;
+      display: flex;
+      align-items: flex-start;
+      padding-top: 10px;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    /* === SAFETY === */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .sc {
+      border-radius: 10px;
+      padding: 16px;
+      border: 1px solid var(--border);
+    }
+
+    .sc.red {
+      border-left: 3px solid var(--red);
+      background: var(--red-pale);
+    }
+
+    .sc.green {
+      border-left: 3px solid var(--green);
+      background: var(--green-pale);
+    }
+
+    .sc.blue {
+      border-left: 3px solid var(--sky);
+      background: var(--blue-pale);
+    }
+
+    .sc-icon {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .sc-t {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .sc-b {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* === FEATURES GRID === */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 22px 0;
+    }
+
+    .feat-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .feat-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+      transform: translateY(-2px);
+    }
+
+    .feat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .feat-card.blue::before {
+      background: var(--sky);
+    }
+
+    .feat-card.green::before {
+      background: var(--green);
+    }
+
+    .feat-card.violet::before {
+      background: var(--violet);
+    }
+
+    .feat-card.gold::before {
+      background: var(--gold);
+    }
+
+    .feat-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .feat-icon.blue {
+      background: var(--blue-pale);
+    }
+
+    .feat-icon.green {
+      background: var(--green-pale);
+    }
+
+    .feat-icon.violet {
+      background: var(--violet-pale);
+    }
+
+    .feat-icon.gold {
+      background: var(--gold-pale);
+    }
+
+    .feat-t {
+      font-family: 'Syne', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+
+    .feat-b {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .feat-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 20px;
+      margin-top: 9px;
+    }
+
+    .feat-tag.blue {
+      background: var(--blue-pale);
+      color: var(--blue-d);
+    }
+
+    .feat-tag.green {
+      background: var(--green-pale);
+      color: var(--green);
+    }
+
+    .feat-tag.excl {
+      background: var(--ink2);
+      color: #90CDF4;
+      font-size: 9px;
+      letter-spacing: 0.5px;
+    }
+
+    /* === REVENUE TABLE === */
+    .rev-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      margin: 20px 0;
+    }
+
+    .rev-table th {
+      text-align: left;
+      padding: 10px 13px;
+      background: var(--ink2);
+      color: #fff;
+      font-weight: 500;
+      font-size: 11px;
+    }
+
+    .rev-table th:first-child {
+      border-radius: 6px 0 0 0;
+    }
+
+    .rev-table th:last-child {
+      border-radius: 0 6px 0 0;
+      text-align: right;
+    }
+
+    .rev-table td {
+      padding: 10px 13px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .rev-table td:last-child {
+      text-align: right;
+      font-weight: 500;
+    }
+
+    .rev-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .rev-table tr:nth-child(even) td {
+      background: var(--surf);
+    }
+
+    .rev-table tr.total td {
+      background: var(--ink2);
+      font-weight: 600;
+      border-top: 2px solid var(--sky);
+      color: #fff;
+    }
+
+    .rev-table tr.total td:last-child {
+      font-weight: 800;
+      font-size: 17px;
+      color: #90CDF4;
+    }
+
+    .rev-table tbody tr:hover td {
+      background: var(--surf);
+      transition: background 0.15s;
+    }
+
+    .rev-table tbody tr.total:hover td {
+      background: #243d61;
+    }
+
+    /* === KPI ROW === */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .kpi-box {
+      text-align: center;
+      padding: 20px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .kpi-box:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
+    }
+
+    .kpi-v {
+      font-family: 'Syne', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .kpi-v.blue {
+      color: var(--blue-d);
+    }
+
+    .kpi-v.green {
+      color: var(--green);
+    }
+
+    .kpi-l {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .kpi-s {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 3px;
+      opacity: 0.7;
+    }
+
+    /* === TWO COLUMNS === */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 22px 0;
+    }
+
+    .bring-b {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .bring-b h4 {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 13px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border);
+      font-family: 'Syne', sans-serif;
+    }
+
+    .bring-b h4.blue {
+      color: var(--sky);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bring-b h4.blue::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--sky);
+      flex-shrink: 0;
+    }
+
+    .bring-b h4.green {
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bring-b h4.green::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    .bring-item {
+      font-size: 12px;
+      color: var(--ink3);
+      padding: 5px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.4;
+    }
+
+    .bring-item::before {
+      content: '→';
+      color: var(--muted);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* === PHASES === */
+    .phase-row {
+      display: flex;
+      gap: 12px;
+      margin: 9px 0;
+    }
+
+    .phase-badge {
+      flex-shrink: 0;
+      background: var(--blue-pale);
+      border: 1px solid var(--sky);
+      color: var(--blue-d);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 20px;
+      height: fit-content;
+      margin-top: 2px;
+      white-space: nowrap;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .phase-text {
+      font-size: 13px;
+      color: var(--ink3);
+      line-height: 1.5;
+    }
+
+    /* === FOOTER === */
+    .footer {
+      background: var(--ink);
+      padding: 28px 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .footer-brand {
+      font-family: 'Syne', sans-serif;
+      color: rgba(255, 255, 255, 0.35);
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand strong {
+      color: #90CDF4;
+    }
+
+    .footer-note {
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.2);
+      text-align: right;
+    }
+
+    /* === LOGO === */
+    .logo-svg { display: block; }
+
+    /* === HERO LOGO BAR === */
+    .hero-logo-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 44px;
+    }
+
+    .hero-logo-bar .confidential-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .hero-logo-bar .confidential-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #90CDF4;
+      flex-shrink: 0;
+    }
+
+    /* === SECTION DECORATION === */
+    .section {
+      position: relative;
+    }
+
+    .section-logo-mark {
+      position: absolute;
+      top: 48px;
+      right: 64px;
+      opacity: 0.04;
+      pointer-events: none;
+    }
+
+    /* === TABLE ENHANCEMENTS === */
+    .vs-table tbody tr:hover td {
+      background-color: #f0f7ff;
+      transition: background 0.15s;
+    }
+    .vs-table tbody tr:hover td.us {
+      background-color: #d6eeff;
+    }
+
+    /* === PROGRESS BAR ANIMATION === */
+    @keyframes barSlide {
+      from { transform: scaleX(0); transform-origin: left; }
+      to   { transform: scaleX(1); transform-origin: left; }
+    }
+    .pm-fill {
+      animation: barSlide 1.4s cubic-bezier(.4,0,.2,1) both;
+    }
+
+    /* === CALLOUT ICON === */
+    .callout.blue::before  { content: 'ℹ'; margin-right: 6px; color: var(--sky); font-style: normal; }
+    .callout.green::before { content: '✓'; margin-right: 6px; color: var(--green); font-style: normal; }
+    .callout.gold::before  { content: '→'; margin-right: 6px; color: var(--gold); font-style: normal; }
+
+    /* === HERO GLOW === */
+    .hero h1 em {
+      text-shadow: 0 0 40px rgba(144,205,244,0.4);
+    }
+
+    /* === SECTION NAV DOT === */
+    .section::after {
+      content: '';
+      display: none;
+    }
+
+    /* === PAGE CORNER MARK === */
+    .page-corner {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      opacity: 0.12;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* === TELEDOCO PLUS MARK === */
+    .td-plus {
+      color: #3182CE;
+      font-weight: 800;
+      font-style: normal;
+    }
+
+    /* === ANIMATED BARS === */
+    @keyframes grow {
+      from { width: 0; }
+      to { width: var(--w); }
+    }
+    .pm-fill {
+      animation: grow 1.2s cubic-bezier(.4,0,.2,1) both;
+    }
+  </style>
+</head>
+<body>
+  <style>
+    /* === FINANCIAL MODEL ADDITIONS === */
+    .stream { border:1px solid var(--border); border-radius:14px; padding:22px 24px; margin:16px 0; background:#fff; transition:box-shadow .2s, transform .2s; }
+    .stream:hover { box-shadow:0 8px 32px rgba(0,0,0,.06); transform:translateY(-2px); }
+    .stream-head { display:flex; align-items:center; gap:13px; margin-bottom:4px; flex-wrap:wrap; }
+    .stream-no { font-family:'Syne',sans-serif; font-size:14px; font-weight:800; color:#90CDF4; background:var(--ink2); width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .stream-title { font-family:'Syne',sans-serif; font-size:16px; font-weight:700; color:var(--ink); line-height:1.2; }
+    .stream-tag { display:inline-block; font-size:9px; font-weight:700; letter-spacing:1px; text-transform:uppercase; padding:3px 10px; border-radius:20px; background:var(--ink2); color:#90CDF4; font-family:'Syne',sans-serif; }
+    .stream-desc { font-size:12.5px; color:var(--ink3); line-height:1.65; margin:10px 0 14px; }
+    .split { display:grid; gap:10px; margin:14px 0; }
+    .split.c3 { grid-template-columns:repeat(3,1fr); }
+    .split.c4 { grid-template-columns:repeat(4,1fr); }
+    .split.c5 { grid-template-columns:repeat(5,1fr); }
+    .split-cell { background:var(--surf); border:1px solid var(--border); border-radius:10px; padding:12px 13px; }
+    .split-cell.you { background:var(--ink2); border-color:var(--ink2); }
+    .scl { font-size:10.5px; color:var(--muted); line-height:1.3; margin-bottom:6px; }
+    .split-cell.you .scl { color:rgba(255,255,255,.55); }
+    .scv { font-family:'Syne',sans-serif; font-size:19px; font-weight:800; color:var(--ink); line-height:1; }
+    .split-cell.you .scv { color:#90CDF4; }
+    .scs { font-size:10px; color:var(--muted); margin-top:4px; line-height:1.3; }
+    .split-cell.you .scs { color:rgba(255,255,255,.4); }
+    .you-get { display:flex; align-items:baseline; gap:8px 16px; flex-wrap:wrap; background:var(--blue-pale); border:1px solid #BEE3F8; border-radius:10px; padding:14px 18px; margin:16px 0 4px; }
+    .you-get-l { font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--blue-d); font-weight:600; font-family:'Syne',sans-serif; }
+    .you-get-v { font-family:'Syne',sans-serif; font-size:24px; font-weight:800; color:var(--blue-d); }
+    .you-get-s { font-size:11.5px; color:var(--muted); }
+    .check { font-size:12px; color:var(--green); font-weight:600; margin-top:8px; display:flex; align-items:center; gap:6px; }
+    .opex-list { list-style:none; margin:12px 0 4px; }
+    .opex-list li { font-size:12px; color:var(--ink3); padding:5px 0; border-bottom:1px dotted var(--border); display:flex; justify-content:space-between; gap:12px; }
+    .opex-list li span:last-child { color:var(--blue-d); font-weight:600; white-space:nowrap; }
+    .opex-list li.sum { border-bottom:none; border-top:2px solid var(--border); margin-top:4px; padding-top:9px; font-weight:600; color:var(--ink); }
+    .opex-list li.sum span:last-child { color:var(--ink); }
+    .num-neg { color:var(--red); font-weight:600; }
+    .num-pos { color:var(--green); font-weight:600; }
+    .pay-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin:24px 0; }
+    .pay-cell { border-radius:12px; padding:18px 14px; text-align:center; border:1px solid var(--border); }
+    .pay-cell.neg { background:var(--red-pale); border-color:#FCA5A5; }
+    .pay-cell.pos { background:var(--green-pale); border-color:#A7F3D0; }
+    .pay-yr { font-size:10px; letter-spacing:1.5px; text-transform:uppercase; color:var(--muted); font-family:'Syne',sans-serif; margin-bottom:9px; }
+    .pay-v { font-family:'Syne',sans-serif; font-size:19px; font-weight:800; line-height:1; }
+    .pay-cell.neg .pay-v { color:var(--red); }
+    .pay-cell.pos .pay-v { color:var(--green); }
+    .pay-note { font-size:10px; color:var(--muted); margin-top:7px; line-height:1.3; }
+    .yr-table th:not(:first-child), .yr-table td:not(:first-child) { text-align:right; }
+    .yr-table tr.hl td:last-child { color:#90CDF4; font-weight:800; }
+    @media (max-width:760px){ .split.c3,.split.c4,.split.c5,.pay-grid{grid-template-columns:repeat(2,1fr);} }
+  </style>
+
+  <div class="page">
+
+    <!-- ═══ TOP NAV BAR ═══ -->
+    <div style="background:#fff; border-bottom: 1px solid #E2E8F0; padding: 14px 64px; display:flex; align-items:center; justify-content:space-between; position:sticky; top:0; z-index:100; backdrop-filter:blur(8px); background:rgba(255,255,255,0.95);">
+      <img src="teledoco_logo.jpg" height="76" alt="Teledoco" style="display:block;">
+      <div style="display:flex; gap:24px; align-items:center;">
+        <span style="font-size:11px; color:#718096; font-family:'Syne',sans-serif; letter-spacing:1px; text-transform:uppercase;">Финансовая модель · Чехия</span>
+        <span style="background:#EBF4FF; color:#1A4A80; font-size:10px; font-weight:600; padding:4px 12px; border-radius:20px; border:1px solid #BEE3F8; font-family:'Syne',sans-serif; letter-spacing:0.5px;">Июнь 2026</span>
+      </div>
+    </div>
+
+    <!-- ═══ HERO ═══ -->
+    <div class="hero">
+      <div class="hero-strip"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-logo-bar">
+        <div class="confidential-badge">Confidential · Финансовая модель · До NDA</div>
+      </div>
+
+      <div class="hero-eyebrow">Czech Hub · Экономика партнёрства · Июнь 2026</div>
+      <h1>Финансовая модель:<br><em>9 потоков дохода</em><br>и окупаемость к 3-му году</h1>
+      <p class="hero-sub">Поэтапный запуск: первые консультации — за 6–8 недель, аптека — по мере прохождения регуляторики SÚKL, медтуризм — в масштабе с 12-го месяца.</p>
+      <div class="hero-meta">
+        <div>
+          <div class="hm-lbl">Адресовано</div>
+          <div class="hm-val">Czech Strategic Partner</div>
+        </div>
+        <div>
+          <div class="hm-lbl">Дата</div>
+          <div class="hm-val">Июнь 2026</div>
+        </div>
+        <div>
+          <div class="hm-lbl">Статус</div>
+          <div class="hm-val">Финансовая модель · До NDA</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hs-val"><em>€5,45M</em></div>
+          <div class="hs-lbl">чистый доход партнёра в год 5</div>
+        </div>
+        <div>
+          <div class="hs-val">Год <em>3</em></div>
+          <div class="hs-lbl">полный возврат инвестиций</div>
+        </div>
+        <div>
+          <div class="hs-val"><em>9</em></div>
+          <div class="hs-lbl">независимых потоков дохода</div>
+        </div>
+        <div>
+          <div class="hs-val"><em>+€12,2M</em></div>
+          <div class="hs-lbl">суммарный результат за 5 лет</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ VISUAL BANNER ═══ -->
+    <div style="background:#0D1B35; display:flex; align-items:center; gap:0;">
+      <img src="555.png" alt="Teledoco — онлайн-консультация с врачом" style="width:60%; display:block; object-fit:contain;">
+      <div style="flex:1; padding:36px 40px;">
+        <div style="font-family:'Syne',sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.45); margin-bottom:12px;">Teledoco · Czech Hub</div>
+        <div style="font-family:'Syne',sans-serif; font-size:24px; font-weight:800; color:#fff; line-height:1.25;">Консультации. Аптека. Медтуризм.<br><span style="color:#90CDF4;">Девять источников дохода.</span></div>
+      </div>
+    </div>
+
+    <!-- ═══ 1. СРОКИ ═══ -->
+    <div class="section">
+      <div class="eyebrow">1 · Сроки</div>
+      <div class="sec-title">Когда стартуем — поэтапно</div>
+      <div class="body-text">
+        <p>Первые консультации идут быстро. Аптека — дольше: это реальность регуляторики <strong>SÚKL</strong> (Státní ústav pro kontrolu léčiv). Запускаемся параллельными потоками — самый быстрый кусок приносит деньги, пока готовится самый маржинальный.</p>
+      </div>
+
+      <div class="phase-row">
+        <div class="phase-badge">Мес 1–2</div>
+        <div class="phase-text"><strong>Юридический старт.</strong> Регистрация чешского юрлица и налоговый учёт. Аренда помещений: хаб-офис + отдельное помещение под аптеку (нужны разные). Начало лицензионного процесса в SÚKL. Параллельно — онбординг первых русскоязычных врачей на платформу.</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Мес 2–3</div>
+        <div class="phase-text"><strong>Первые консультации идут.</strong> Телемедицина запускается здесь — это самый быстрый кусок. Правовая база есть: EU Directive 2011/24/EU + Zákon č. 372/2011 Sb. Технически 6–8 недель от старта — и первые приёмы работают.</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Мес 5–7</div>
+        <div class="phase-text"><strong>Базовая аптека (нестерильное производство).</strong> Капсулы, пероральные формы, кремы, мази, дозет-контейнеры. Первые хронические препараты, пептиды в пероральных формах, косметологические составы. Параллельно открывается хаб-офис и курьерская служба по Праге (цель — 24 часа).</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Мес 12–16</div>
+        <div class="phase-text"><strong>Полная аптека (стерильное производство).</strong> Асептический блок: инъекции, инфузии, глазные капли, онкопрепараты в индивидуальных дозировках. Гормональные импланты, педиатрические стерильные формы, фенольные и другие пилинги под рецепт. Это самый важный этап — здесь основная маржа.</div>
+      </div>
+      <div class="phase-row">
+        <div class="phase-badge">Мес 12+</div>
+        <div class="phase-text"><strong>Медицинский туризм в масштабе.</strong> Партнёрства с клиниками Праги и Карловых Вар оформлены, поток идёт.</div>
+      </div>
+
+      <div class="vs-wrap" style="margin-top:24px;">
+        <table class="vs-table">
+          <thead>
+            <tr>
+              <th>Веха</th>
+              <th class="us">Срок от старта</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Первые консультации</td><td class="us">6–8 недель</td></tr>
+            <tr><td>Базовая аптека (нестерильная)</td><td class="us">5–7 месяцев</td></tr>
+            <tr><td>Полная аптека со стерильным блоком</td><td class="us">12–16 месяцев</td></tr>
+            <tr><td>Медтуризм в полную силу</td><td class="us">12+ месяцев</td></tr>
+            <tr><td>Словакия (параллельный запуск)</td><td class="us">+2–3 месяца к каждому этапу</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ═══ 2. БИЗНЕС-МОДЕЛЬ ═══ -->
+    <div class="section">
+      <div class="eyebrow">2 · Бизнес-модель и стратегия — Чехия</div>
+      <div class="sec-title">Базовая логика: один пациент — несколько источников дохода</div>
+      <div class="body-text">
+        <p>Пациент из базы Хаба → телеконсультация на родном языке → врач назначает → рецепт автоматически уходит в нашу аптеку → доставка в Праге за 24 часа. Нужна операция — партнёрская клиника в Чехии. Нужно за рубеж — организуем под ключ.</p>
+      </div>
+
+      <div class="callout gold" style="margin-top:16px;"><strong>Масштаб расчётов.</strong> Здесь всё посчитано только по Чехии, и цифры сознательно пессимистичные. Потенциально та же модель разворачивается на весь Евросоюз — Германию в том числе. То есть приведённые суммы — это нижняя граница, а не потолок.</div>
+
+      <div class="flow-bg">
+        <div class="flow-lbl">Базовая логика потока — от запроса до выручки</div>
+        <div class="flow-stages">
+          <div class="flow-stage on">
+            <div class="flow-stage-num">01</div>
+            <div class="flow-stage-t">Пациент из базы</div>
+            <div class="flow-stage-s">100 000 человек с реальным запросом</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage">
+            <div class="flow-stage-num">02</div>
+            <div class="flow-stage-t">Телеконсультация</div>
+            <div class="flow-stage-s">На родном языке, врач назначает</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage on">
+            <div class="flow-stage-num">03</div>
+            <div class="flow-stage-t">Рецепт → аптека</div>
+            <div class="flow-stage-s">Автоматически, компаундинг</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage">
+            <div class="flow-stage-num">04</div>
+            <div class="flow-stage-t">Доставка 24 ч</div>
+            <div class="flow-stage-s">Курьер по Праге</div>
+          </div>
+          <div class="flow-arr">→</div>
+          <div class="flow-stage on">
+            <div class="flow-stage-num">05</div>
+            <div class="flow-stage-t">Операция / медтуризм</div>
+            <div class="flow-stage-s">Клиника в Чехии или за рубеж под ключ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec-title" style="font-size:19px; margin-top:34px;">Что сейчас происходит на рынке — и это нам прямо на руку</div>
+      <div class="body-text">
+        <p>Государственная система сжимается — и это играет нам на руку. Препараты вылетают из страхового возмещения, врачи зарабатывают меньше, бесплатная диагностика урезается. Для нас это три точки роста:</p>
+      </div>
+      <div class="feat-grid" style="grid-template-columns:repeat(3,1fr);">
+        <div class="feat-card green">
+          <div class="feat-icon green">💶</div>
+          <div class="feat-t">Люди начинают платить сами</div>
+          <div class="feat-b">За то, что раньше получали бесплатно. Наш компаундинг в 3–7 раз дешевле брендовых аналогов — это конкретное преимущество.</div>
+          <div class="feat-tag green">3–7× дешевле</div>
+        </div>
+        <div class="feat-card blue">
+          <div class="feat-icon blue">🩺</div>
+          <div class="feat-t">Врачи ищут доход</div>
+          <div class="feat-b">Заработки в системе падают — привлекать врачей на платформу будет легче и дешевле.</div>
+          <div class="feat-tag blue">Дешевле онбординг</div>
+        </div>
+        <div class="feat-card violet">
+          <div class="feat-icon violet">📈</div>
+          <div class="feat-t">Растёт спрос на платный сервис</div>
+          <div class="feat-b">Запрос на качественный платный сервис, которого государственная система больше не даёт.</div>
+          <div class="feat-tag violet">Растущий рынок</div>
+        </div>
+      </div>
+
+      <div class="sec-title" style="font-size:19px; margin-top:28px;">Косметология и эстетика — отдельное направление с первого дня</div>
+      <div class="pharm-card" style="margin-top:14px;">
+        <div class="pharm-flag">💉</div>
+        <div class="pharm-country">Cash-pay рынок — страховка не покрывает, растёт быстро</div>
+        <div class="pharm-2col" style="margin-top:14px;">
+          <div>
+            <div class="pharm-section-lbl">Консультации и производство</div>
+            <ul class="pharm-list">
+              <li>Онлайн-консультации с дерматологами и косметологами — та же модель, что и остальные врачи</li>
+              <li>Поверхностные, срединные и глубокие химические пилинги (включая фенольные) по рецепту врача</li>
+              <li>Персонализированные серумы, мезококтейли, AHA/BHA-составы по авторским рецептурам</li>
+              <li>Инъекционные витаминные коктейли</li>
+            </ul>
+          </div>
+          <div>
+            <div class="pharm-section-lbl">Рефералы и экономика</div>
+            <ul class="pharm-list">
+              <li>Реферал к местным косметологам-партнёрам: они дают нам процент, Хаб получает свою долю</li>
+              <li>Cash-pay рынок — пациент платит сам, страховка не участвует</li>
+              <li>Быстрый рост спроса на эстетику и anti-aging</li>
+              <li>Производство пилингов и составов — в той же аптеке, без отдельных вложений</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pharm-badge">Подробная экономика — Поток 6 ниже</div>
+      </div>
+    </div>
+
+    <!-- ═══ VISUAL BANNER ═══ -->
+    <div style="background:#0D1B35; display:flex; align-items:center; gap:0;">
+      <img src="kling_20260529_作品_Candid_ove_4356_0.png" alt="Teledoco — приложение пациента" style="width:55%; display:block; object-fit:contain;">
+      <div style="flex:1; padding:32px 40px;">
+        <div style="font-family:'Syne',sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.45); margin-bottom:12px;">Один пациент — девять потоков</div>
+        <div style="font-family:'Syne',sans-serif; font-size:23px; font-weight:800; color:#fff; line-height:1.25;">Каждый приём запускает <span style="color:#90CDF4;">цепочку выручки</span></div>
+      </div>
+    </div>
+
+    <!-- ═══ 3. ПОТОКИ ДОХОДА ═══ -->
+    <div class="section">
+      <div class="eyebrow">3 · Кто сколько зарабатывает</div>
+      <div class="sec-title">Экономика по каждому потоку — точно по цифрам</div>
+      <div class="body-text">
+        <p>Девять независимых потоков. Для каждого — кто сколько получает и сколько это даёт Хабу в год. Все доли и суммы приведены ровно так, как в расчёте.</p>
+      </div>
+
+      <!-- Поток 1 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">1</div>
+          <div class="stream-title">Телемедицинские консультации</div>
+        </div>
+        <div class="stream-desc">Средняя цена: врач общей практики <strong>€65–75</strong>, специалист <strong>€100–150</strong>, средняя по всей базе — <strong>€85</strong>.</div>
+        <div class="split c4">
+          <div class="split-cell">
+            <div class="scl">Врач получает</div>
+            <div class="scv">€59,50</div>
+            <div class="scs">70%</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Комиссия платформы</div>
+            <div class="scv">€25,50</div>
+            <div class="scs">30%</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Хаб — 30% от комиссии</div>
+            <div class="scv">€7,65</div>
+            <div class="scs">за консультацию</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Платформе остаётся</div>
+            <div class="scv">€17,85</div>
+            <div class="scs">за консультацию</div>
+          </div>
+        </div>
+        <div class="check">✓ Проверка: 59,50 + 7,65 + 17,85 = 85,00</div>
+        <div class="you-get">
+          <span class="you-get-l">Доход Хаба</span>
+          <span class="you-get-v">€191 250/год</span>
+          <span class="you-get-s">10 000 активных пациентов × 2,5 консультации в год × €7,65</span>
+        </div>
+      </div>
+
+      <!-- Поток 2 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">2</div>
+          <div class="stream-title">Компаундинговая аптека</div>
+          <span class="stream-tag">★ Главный поток</span>
+        </div>
+        <div class="stream-desc">Средняя стоимость курса по хроническим заболеваниям — <strong>€150/мес</strong> на пациента.</div>
+        <div class="split c5">
+          <div class="split-cell">
+            <div class="scl">Пациент платит</div>
+            <div class="scv">€150</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Субстанция (наше пр-во)</div>
+            <div class="scv">€20</div>
+            <div class="scs">наш актив и расходы</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Чистый доход к разделу</div>
+            <div class="scv">€130</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Хаб — 40%</div>
+            <div class="scv">€52</div>
+            <div class="scs">пациент/мес</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Платформа — 60%</div>
+            <div class="scv">€78</div>
+            <div class="scs">пациент/мес</div>
+          </div>
+        </div>
+        <div class="stream-desc" style="margin-bottom:6px;">Из своих 40% Хаб покрывает операционку аптеки. Реальные расходы (оценка по объёму):</div>
+        <ul class="opex-list">
+          <li><span>2–4 фармацевта</span><span>€8 000–16 000/мес</span></li>
+          <li><span>Аренда помещения</span><span>€4 000–6 000/мес</span></li>
+          <li><span>Расходники, упаковка, контроль качества</span><span>€5 000–12 000/мес</span></li>
+          <li><span>Доставка (€2–3 на заказ)</span><span>€3 000–8 000/мес</span></li>
+          <li class="sum"><span>Итого опекс</span><span>€20 000–42 000/мес</span></li>
+        </ul>
+        <div class="stream-desc" style="margin:16px 0 8px;">Числа по годам (20% активных пациентов переходят на регулярную терапию):</div>
+        <table class="rev-table yr-table">
+          <thead>
+            <tr>
+              <th>Год</th>
+              <th>Пациентов в аптеке</th>
+              <th>Валовый доход (40%)</th>
+              <th>Опекс аптеки</th>
+              <th>Чистая прибыль</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>600 <small style="color:var(--muted)">(4 мес.)</small></td><td>€124 800</td><td>€40 000</td><td>€84 800</td></tr>
+            <tr><td>2</td><td>1 600</td><td>€998 400</td><td>€240 000</td><td>€758 400</td></tr>
+            <tr><td>3</td><td>3 000</td><td>€1 872 000</td><td>€420 000</td><td>€1 452 000</td></tr>
+            <tr><td>4</td><td>4 400</td><td>€2 745 600</td><td>€600 000</td><td>€2 145 600</td></tr>
+            <tr class="hl"><td>5</td><td>5 600</td><td>€3 494 400</td><td>€780 000</td><td>€2 714 400</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Поток 3 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">3</div>
+          <div class="stream-title">Подтверждение рецептов (роуминг)</div>
+        </div>
+        <div class="stream-desc">Когда наш врач из России или другой страны назначает препарат пациенту в ЕС — нужно подтверждение от лицензированного чешского врача в Хабе. Занимает 2–5 минут, полуавтоматически.</div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">Стоимость подтверждения</div>
+            <div class="scv">€10–12</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Хаб — 80%</div>
+            <div class="scv">€8–10</div>
+            <div class="scs">за рецепт</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Платформа — 20%</div>
+            <div class="scv">технология</div>
+          </div>
+        </div>
+        <div class="stream-desc" style="margin:14px 0 8px;">По годам (1 рецепт/мес на каждого аптечного пациента):</div>
+        <table class="rev-table yr-table">
+          <thead>
+            <tr>
+              <th>Год</th>
+              <th>Рецептов/мес</th>
+              <th>Доход Хаба/год</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>600 <small style="color:var(--muted)">(4 мес.)</small></td><td>€19 200</td></tr>
+            <tr><td>2</td><td>1 600</td><td>€172 800</td></tr>
+            <tr><td>3</td><td>3 000</td><td>€324 000</td></tr>
+            <tr><td>4</td><td>4 400</td><td>€475 200</td></tr>
+            <tr class="hl"><td>5</td><td>5 600</td><td>€604 800</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Поток 4 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">4</div>
+          <div class="stream-title">Медицинский туризм В Чехию</div>
+        </div>
+        <div class="stream-desc">Пациенты из России, СНГ, ЮВА едут лечиться в партнёрские клиники Хаба.</div>
+        <div class="eu-tags">
+          <span class="eu-tag">Стоматология (полный курс): €1 500–4 000</span>
+          <span class="eu-tag">Ортопедия (эндопротезирование): €8 000–15 000</span>
+          <span class="eu-tag">Карловы Вары (реабилитация, кардио): €2 000–6 000</span>
+          <span class="eu-tag">ЭКО: €3 500–7 000</span>
+          <span class="eu-tag">Офтальмология: €1 500–4 000</span>
+          <span class="eu-tag" style="background:var(--ink2); color:#90CDF4; border-color:var(--ink2);">Средний чек: €4 500</span>
+        </div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">Клиника платит нам</div>
+            <div class="scv">12%</div>
+            <div class="scs">от суммы процедуры</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Хаб — 35% от наших 12%</div>
+            <div class="scv">4,2%</div>
+            <div class="scs">от суммы процедуры</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Пример: процедура €5 000</div>
+            <div class="scv">€210</div>
+            <div class="scs">клиника нам €600 → Хабу €210</div>
+          </div>
+        </div>
+        <div class="you-get">
+          <span class="you-get-l">Доход Хаба (год 1)</span>
+          <span class="you-get-v">€68 040/год</span>
+          <span class="you-get-s">30 пациентов/мес × 12 × €4 500 × 4,2%</span>
+        </div>
+      </div>
+
+      <!-- Поток 5 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">5</div>
+          <div class="stream-title">Медицинский туризм ИЗ Чехии</div>
+        </div>
+        <div class="stream-desc">Пациенты Хаба хотят в Израиль, Германию, Таиланд — мы организуем поездку под ключ.</div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">Сервисный сбор платформы</div>
+            <div class="scv">10%</div>
+            <div class="scs">от стоимости процедуры</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Хаб — 35% от наших 10%</div>
+            <div class="scv">3,5%</div>
+            <div class="scs">от суммы процедуры</div>
+          </div>
+          <div class="split-cell">
+            <div class="scl">Пример: операция €8 000</div>
+            <div class="scv">€280</div>
+            <div class="scs">мы берём €800 → Хабу €280</div>
+          </div>
+        </div>
+        <div class="you-get">
+          <span class="you-get-l">Доход Хаба (год 1)</span>
+          <span class="you-get-v">€44 100/год</span>
+          <span class="you-get-s">15 пациентов/мес × 12 × €7 000 × 3,5%</span>
+        </div>
+      </div>
+
+      <!-- Поток 6 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">6</div>
+          <div class="stream-title">Косметология</div>
+        </div>
+        <div class="stream-desc">Консультационная часть — та же модель, что Поток 1 (Хаб получает 30% от нашей 30% комиссии). Аптечная часть (пилинги, серумы, персональные составы) — та же модель, что Поток 2 (40% от чистого). Реферал к местным косметологам: они платят нам 15–20%, Хаб получает 35% от этого.</div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">Консервативно — год 1</div>
+            <div class="scv">€25–35K</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 3</div>
+            <div class="scv">€180–250K</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 5</div>
+            <div class="scv">€400–550K</div>
+          </div>
+        </div>
+        <div class="callout gold" style="margin-top:14px;">Цифры консервативные — реальный потенциал выше, особенно если партнёр найдёт 2–3 косметологических клиники на условиях реферала.</div>
+      </div>
+
+      <!-- Поток 7 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">7</div>
+          <div class="stream-title">Подписки врачей (привлечённых Хабом)</div>
+        </div>
+        <div class="stream-desc">Тариф Professional — <strong>€49/мес</strong> на врача. Хаб получает 25% от платежей врачей, которых привёл сам.</div>
+        <div class="you-get">
+          <span class="you-get-l">Доход Хаба</span>
+          <span class="you-get-v">€29 400/год</span>
+          <span class="you-get-s">200 врачей × €49 × 25% × 12 мес — небольшой, но пассивный, растёт с базой</span>
+        </div>
+      </div>
+
+      <!-- Поток 8 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">8</div>
+          <div class="stream-title">Кросс-хаб</div>
+        </div>
+        <div class="stream-desc">Когда пациент Хаба покупает препарат в нашей тайской или другой аптеке — Хаб получает <strong>10%</strong> от дохода того хаба с этой транзакции.</div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">Доля Хаба</div>
+            <div class="scv">10%</div>
+            <div class="scs">от дохода хаба с транзакции</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 1</div>
+            <div class="scv">€10–15K</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 3+</div>
+            <div class="scv">€80–150K</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Поток 9 -->
+      <div class="stream">
+        <div class="stream-head">
+          <div class="stream-no">9</div>
+          <div class="stream-title">Клинические исследования</div>
+        </div>
+        <div class="stream-desc">Начиная с года 2–3, когда накопится верифицированная когорта пациентов с конкретными нозологиями. Фармкомпании платят за рекрутинг <strong>€3 000–10 000</strong> за одного верифицированного пациента в КИ. Хаб получает 35% от рекрутинговых сборов по своей когорте.</div>
+        <div class="split c3">
+          <div class="split-cell">
+            <div class="scl">За пациента в КИ</div>
+            <div class="scv">€3–10K</div>
+            <div class="scs">Хаб — 35% от сбора</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 2</div>
+            <div class="scv">€30–50K</div>
+          </div>
+          <div class="split-cell you">
+            <div class="scl">Год 4–5</div>
+            <div class="scv">€200–350K</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ VISUAL BANNER ═══ -->
+    <div style="background:#0D1B35; display:flex; align-items:center; gap:0;">
+      <div style="flex:1; padding:32px 40px;">
+        <div style="font-family:'Syne',sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:rgba(255,255,255,0.45); margin-bottom:12px;">Аптека — главный драйвер</div>
+        <div style="font-family:'Syne',sans-serif; font-size:23px; font-weight:800; color:#fff; line-height:1.25;">€2,71M чистой прибыли<br><span style="color:#90CDF4;">к пятому году</span></div>
+      </div>
+      <img src="kling_20260529_作品_Photoreali_4456_0.png" alt="Teledoco Pharmacy — доставка препаратов" style="width:55%; display:block; object-fit:contain;">
+    </div>
+
+    <!-- ═══ 4. ИТОГОВАЯ ТАБЛИЦА ═══ -->
+    <div class="section" style="position:relative; overflow:hidden;">
+      <div class="eyebrow">4 · Итог по доходу</div>
+      <div class="sec-title">Чистый доход Хаба — 5 лет, по всем потокам</div>
+      <table class="rev-table yr-table">
+        <thead>
+          <tr>
+            <th>Поток</th>
+            <th>Год 1</th>
+            <th>Год 2</th>
+            <th>Год 3</th>
+            <th>Год 4</th>
+            <th>Год 5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Консультации (30% от комиссии)</td><td>€57K</td><td>€153K</td><td>€287K</td><td>€421K</td><td>€536K</td></tr>
+          <tr><td>Аптека — чистая прибыль</td><td>€85K</td><td>€758K</td><td>€1 452K</td><td>€2 146K</td><td>€2 714K</td></tr>
+          <tr><td>Роуминг рецептов (80%)</td><td>€19K</td><td>€173K</td><td>€324K</td><td>€475K</td><td>€605K</td></tr>
+          <tr><td>Медтуризм В Чехию (4,2%)</td><td>€68K</td><td>€113K</td><td>€227K</td><td>€340K</td><td>€454K</td></tr>
+          <tr><td>Медтуризм ИЗ Чехии (3,5%)</td><td>€44K</td><td>€74K</td><td>€147K</td><td>€221K</td><td>€294K</td></tr>
+          <tr><td>Косметология</td><td>€30K</td><td>€80K</td><td>€200K</td><td>€300K</td><td>€475K</td></tr>
+          <tr><td>Подписки врачей (25%)</td><td>€7K</td><td>€22K</td><td>€44K</td><td>€59K</td><td>€74K</td></tr>
+          <tr><td>Кросс-хаб + КИ + прочее</td><td>€18K</td><td>€80K</td><td>€220K</td><td>€350K</td><td>€520K</td></tr>
+          <tr><td>Минус: опекс хаб-офиса</td><td class="num-neg">−€120K</td><td class="num-neg">−€150K</td><td class="num-neg">−€180K</td><td class="num-neg">−€200K</td><td class="num-neg">−€220K</td></tr>
+          <tr class="total"><td><strong>Итого чистый доход</strong></td><td>€208K</td><td>€1 303K</td><td>€2 721K</td><td>€4 112K</td><td>€5 452K</td></tr>
+        </tbody>
+      </table>
+      <div class="callout blue" style="margin-top:16px;">Аптека — главный драйвер: к 5-му году это €2,71M из €5,45M общего дохода. Но именно сумма девяти потоков делает модель устойчивой — ни один источник не критичен в одиночку.</div>
+    </div>
+
+    <!-- ═══ 5. ИНВЕСТИЦИИ ═══ -->
+    <div class="section">
+      <div class="eyebrow">5 · Инвестиции со стороны Хаба</div>
+      <div class="sec-title">Что нужно вложить</div>
+      <table class="rev-table">
+        <thead>
+          <tr>
+            <th>Статья</th>
+            <th>Сумма</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Аптека: стройка, оборудование (ВЭЖХ, спектрофотометры, асептический блок), лицензирование</td><td>€1 200 000 – €2 000 000</td></tr>
+          <tr><td>Хаб-офис, персонал, маркетинг (год 1)</td><td>€150 000 – €200 000</td></tr>
+          <tr class="total"><td><strong>Итого вложений</strong></td><td><strong>€1 350 000 – €2 200 000</strong></td></tr>
+        </tbody>
+      </table>
+      <div class="kpi-row">
+        <div class="kpi-box">
+          <div class="kpi-v blue">€1,2–2M</div>
+          <div class="kpi-l">Полная аптека со стерильным блоком</div>
+          <div class="kpi-s">максимальная маржа сразу</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v">€400–600K</div>
+          <div class="kpi-l">Старт без стерильного блока</div>
+          <div class="kpi-s">только нестерильный компаундинг, достраивать потом</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v green">€1,6M</div>
+          <div class="kpi-l">Средний сценарий для расчёта окупаемости</div>
+          <div class="kpi-s">используется в таблице ниже</div>
+        </div>
+      </div>
+      <div class="callout gold" style="margin-top:8px;">€1,2–2M реалистичны именно для полного оснащения со стерильным блоком. Без стерильного (нестерильный компаундинг только) — порядка €400–600K, потом достраивать. Это стратегический выбор: быстрее и дешевле vs. сразу максимальная маржа.</div>
+    </div>
+
+    <!-- ═══ 6. ОКУПАЕМОСТЬ ═══ -->
+    <div class="section">
+      <div class="eyebrow">6 · Окупаемость</div>
+      <div class="sec-title">Средний сценарий — инвестиции €1,6M</div>
+      <div class="pay-grid">
+        <div class="pay-cell neg">
+          <div class="pay-yr">Год 1</div>
+          <div class="pay-v">−€1 392K</div>
+          <div class="pay-note">год запуска</div>
+        </div>
+        <div class="pay-cell neg">
+          <div class="pay-yr">Год 2</div>
+          <div class="pay-v">−€89K</div>
+          <div class="pay-note">почти в ноле</div>
+        </div>
+        <div class="pay-cell pos">
+          <div class="pay-yr">Год 3</div>
+          <div class="pay-v">+€2 632K</div>
+          <div class="pay-note">полный возврат инвестиций</div>
+        </div>
+        <div class="pay-cell pos">
+          <div class="pay-yr">Год 4</div>
+          <div class="pay-v">+€6 744K</div>
+          <div class="pay-note">кумулятивно</div>
+        </div>
+        <div class="pay-cell pos">
+          <div class="pay-yr">Год 5</div>
+          <div class="pay-v">+€12 196K</div>
+          <div class="pay-note">суммарно за 5 лет</div>
+        </div>
+      </div>
+      <div class="kpi-row">
+        <div class="kpi-box">
+          <div class="kpi-v green">Год 3</div>
+          <div class="kpi-l">Полный возврат инвестиций</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v blue">+€12,2M</div>
+          <div class="kpi-l">Кумулятивный результат за 5 лет</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-v">≈€1,6M</div>
+          <div class="kpi-l">Вложения в среднем сценарии</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ 7. ЧТО КТО ВНОСИТ ═══ -->
+    <div class="section">
+      <div class="eyebrow">7 · Структура партнёрства</div>
+      <div class="sec-title">Что мы даём, что делает Хаб</div>
+      <div class="two-col">
+        <div class="bring-b">
+          <h4 class="blue" style="display:flex; align-items:center; gap:10px;">
+            <span style="font-size:16px;">🇨🇿</span>
+            Хаб
+          </h4>
+          <div class="bring-item">Пациентская база 100K — это главный актив</div>
+          <div class="bring-item">Местные врачи (чешские специалисты + русскоязычные) на онбординг</div>
+          <div class="bring-item">Клиники-партнёры (Прага, Карловы Вары) для входящего медтуризма</div>
+          <div class="bring-item">Операция аптечного хаба: помещение, фармацевты, EU-лицензирование</div>
+          <div class="bring-item">Логистика и курьерская служба по Чехии</div>
+          <div class="bring-item">Маркетинг к базе Хаба и локальный</div>
+          <div class="bring-item">Навигация в чешском законодательстве и регуляторике</div>
+        </div>
+        <div class="bring-b">
+          <h4 class="green">Мы</h4>
+          <div class="bring-item">Платформа целиком: AI, мэтчинг, рейтинг по исходам, помощь врачу, автодокументация, синхронный перевод</div>
+          <div class="bring-item">Русскоязычные врачи из любой точки мира — именно это база Хаба и хочет</div>
+          <div class="bring-item">Международный поток пациентов-медтуристов в клиники Хаба</div>
+          <div class="bring-item">Субстанции для аптеки с нашего производственного предприятия (ключ к высокой марже)</div>
+          <div class="bring-item">Рецептуры и know-how для компаундинга, включая сложные и эксклюзивные формы</div>
+          <div class="bring-item">Технология роуминга рецептов</div>
+          <div class="bring-item">Страхование malpractice, встроенное в систему</div>
+          <div class="bring-item">Выход пациентов Хаба через нашу глобальную сеть хабов</div>
+          <div class="bring-item">Пул КИ и фармаконадзор на базе когорты Хаба</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ 8. КОММЕНТАРИИ ═══ -->
+    <div class="section">
+      <div class="eyebrow">8 · Комментарии к модели</div>
+      <div class="sec-title">Что важно учесть перед стартом</div>
+      <div class="safety-grid">
+        <div class="sc blue">
+          <div class="sc-icon">💊</div>
+          <div class="sc-t">Аптечные инвестиции</div>
+          <div class="sc-b">€1,2–2M — для полного оснащения со стерильным блоком. Без стерильного (нестерильный компаундинг) — €400–600K, потом достраивать. Стратегический выбор: быстрее и дешевле vs. сразу максимальная маржа.</div>
+        </div>
+        <div class="sc green">
+          <div class="sc-icon">💉</div>
+          <div class="sc-t">Косметология</div>
+          <div class="sc-b">Добавлена отдельным блоком и в стратегию, и в доходную модель. Цифры консервативные — реальный потенциал выше, особенно при 2–3 косметологических клиниках на реферале.</div>
+        </div>
+        <div class="sc red">
+          <div class="sc-icon">🇸🇰</div>
+          <div class="sc-t">Словакия</div>
+          <div class="sc-b">В эту модель не включена, но структура 1-в-1 та же: те же % по всем потокам, отдельная аптека (или общая с Чехией с доставкой через границу — дешевле), отдельное лицензирование ŠÚKL.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-brand">
+        <strong>Teledoco</strong> · Czech Hub · Финансовая модель · Июнь 2026
+      </div>
+      <div class="footer-note">Конфиденциально. До NDA. Все цифры расчётные,<br>уточняются при due diligence.</div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode(node) {
+            const tag = node.parentElement && node.parentElement.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE') return NodeFilter.FILTER_REJECT;
+            return /Teledoco|TELEDOCO/.test(node.textContent)
+              ? NodeFilter.FILTER_ACCEPT
+              : NodeFilter.FILTER_SKIP;
+          }
+        }
+      );
+
+      const nodes = [];
+      let n;
+      while ((n = walker.nextNode())) nodes.push(n);
+
+      nodes.forEach(node => {
+        const parent = node.parentNode;
+        const parts = node.textContent.split(/(Teledoco|TELEDOCO)/g);
+        if (parts.length <= 1) return;
+
+        const frag = document.createDocumentFragment();
+        parts.forEach(part => {
+          if (part === 'Teledoco' || part === 'TELEDOCO') {
+            const s = document.createElement('span');
+            s.className = 'td-plus';
+            s.textContent = '+';
+            frag.appendChild(s);
+            frag.appendChild(document.createTextNode('TELEDOCO'));
+          } else {
+            frag.appendChild(document.createTextNode(part));
+          }
+        });
+        parent.replaceChild(frag, node);
+      });
+    })();
+  </script>
+</body>
+</html>
